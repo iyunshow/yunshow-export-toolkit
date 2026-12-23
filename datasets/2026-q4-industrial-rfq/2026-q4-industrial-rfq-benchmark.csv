@@ -1,0 +1,54 @@
+dimension,code,label_zh,label_en,count,share_pct,snapshot_date
+region,欧洲,欧洲,欧洲,307,40.8,2026-12-23
+region,北美,北美,北美,168,22.3,2026-12-23
+region,亚太,亚太,亚太,132,17.5,2026-12-23
+region,中东,中东,中东,67,8.9,2026-12-23
+region,非洲,非洲,非洲,46,6.1,2026-12-23
+region,拉美,拉美,拉美,33,4.4,2026-12-23
+vertical,L1-10,纺织服装、工装与家纺,"Apparel, Workwear & Home Textiles",123,16.3,2026-12-23
+vertical,L1-04,工业机械、产线与精密机加,"Industrial Machinery, Lines & CNC",110,14.6,2026-12-23
+vertical,L1-05,新能源、储能与电力电气,"New Energy, Storage & Power Electrical",110,14.6,2026-12-23
+vertical,L1-03,五金、紧固件与流体阀门,"Hardware, Fasteners & Fluid Valves",75,10.0,2026-12-23
+vertical,L1-12,化工原料、农资与生物/食品链,"Chemicals, Agri-Inputs & Bio/Food Chain",70,9.3,2026-12-23
+vertical,L1-06,建筑材料、钢构与工程物资,"Building Materials, Steel & Engineering",64,8.5,2026-12-23
+vertical,L1-07,包装、印刷与工业耗材,"Packaging, Printing & Consumables",49,6.5,2026-12-23
+vertical,L1-09,电子信息、照明与安防通信,"Electronics, Lighting & Telecom",47,6.2,2026-12-23
+vertical,L1-01,车辆、工程机械与轨交装备,"Vehicles, Construction Machinery & Rail",41,5.4,2026-12-23
+vertical,L1-08,医疗器械、诊断与实验耗材,"Medical Devices, IVD & Lab Supplies",25,3.3,2026-12-23
+vertical,L1-02,汽车零部件与售后件,Auto Parts & Aftermarket,25,3.3,2026-12-23
+vertical,L1-11,家居家具与商显轻工,"Furniture, Home & Commercial Display",14,1.9,2026-12-23
+procurement_mode,企业私营直采 RFQ,企业私营直采 RFQ,企业私营直采 RFQ,454,60.3,2026-12-23
+procurement_mode,常年复购与 OEM 补库,常年复购与 OEM 补库,常年复购与 OEM 补库,166,22.0,2026-12-23
+procurement_mode,公开招投标与公共采购,公开招投标与公共采购,公开招投标与公共采购,67,8.9,2026-12-23
+procurement_mode,长协、入库招募与项目衍生,长协、入库招募与项目衍生,长协、入库招募与项目衍生,66,8.8,2026-12-23
+certification,CE 欧盟合规认证,CE 欧盟合规认证,CE 欧盟合规认证,125,16.6,2026-12-23
+certification,ISO 9001 质量体系,ISO 9001 质量体系,ISO 9001 质量体系,117,15.5,2026-12-23
+certification,UL / CSA 北美安全认证,UL / CSA 北美安全认证,UL / CSA 北美安全认证,90,12.0,2026-12-23
+certification,IEC / IEEE / UN38.3 电气储能,IEC / IEEE / UN38.3 电气储能,IEC / IEEE / UN38.3 电气储能,82,10.9,2026-12-23
+certification,RoHS / REACH 环保合规,RoHS / REACH 环保合规,RoHS / REACH 环保合规,52,6.9,2026-12-23
+certification,ASME / API / PED 承压流体,ASME / API / PED 承压流体,ASME / API / PED 承压流体,52,6.9,2026-12-23
+certification,OEKO-TEX / GRS / GOTS / BSCI,OEKO-TEX / GRS / GOTS / BSCI,OEKO-TEX / GRS / GOTS / BSCI,35,4.6,2026-12-23
+certification,FDA / IVDR / MDR 医械合规,FDA / IVDR / MDR 医械合规,FDA / IVDR / MDR 医械合规,33,4.4,2026-12-23
+certification,FSC / BRCGS / FSSC 包装食品,FSC / BRCGS / FSSC 包装食品,FSC / BRCGS / FSSC 包装食品,32,4.2,2026-12-23
+certification,ISO 13485 医疗质量体系,ISO 13485 医疗质量体系,ISO 13485 医疗质量体系,19,2.5,2026-12-23
+certification,IATF 16949 汽车质量体系,IATF 16949 汽车质量体系,IATF 16949 汽车质量体系,19,2.5,2026-12-23
+top_country,美国,美国,美国,129,17.1,2026-12-23
+top_country,加拿大,加拿大,加拿大,39,5.2,2026-12-23
+top_country,澳大利亚,澳大利亚,澳大利亚,38,5.0,2026-12-23
+top_country,德国,德国,德国,38,5.0,2026-12-23
+top_country,瑞士,瑞士,瑞士,31,4.1,2026-12-23
+top_country,荷兰,荷兰,荷兰,28,3.7,2026-12-23
+top_country,英国,英国,英国,27,3.6,2026-12-23
+top_country,阿联酋,阿联酋,阿联酋,22,2.9,2026-12-23
+top_country,波兰,波兰,波兰,21,2.8,2026-12-23
+top_country,捷克,捷克,捷克,18,2.4,2026-12-23
+top_country,法国,法国,法国,17,2.3,2026-12-23
+top_country,印度,印度,印度,17,2.3,2026-12-23
+top_country,瑞典,瑞典,瑞典,16,2.1,2026-12-23
+top_country,南非,南非,南非,14,1.9,2026-12-23
+top_country,奥地利,奥地利,奥地利,13,1.7,2026-12-23
+top_country,沙特阿拉伯,沙特阿拉伯,沙特阿拉伯,12,1.6,2026-12-23
+top_country,意大利,意大利,意大利,12,1.6,2026-12-23
+top_country,新加坡,新加坡,新加坡,10,1.3,2026-12-23
+top_country,巴西,巴西,巴西,10,1.3,2026-12-23
+top_country,马来西亚,马来西亚,马来西亚,9,1.2,2026-12-23

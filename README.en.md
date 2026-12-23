@@ -12,6 +12,7 @@
 | [`checklists/b2b-rfq-handover-fields.md`](./checklists/b2b-rfq-handover-fields.md) | Bilingual B2B RFQ handover field matrix separating buyer-stated facts, missing technical details, and commercial commitments requiring human confirmation | Export sales, application engineers, B2B website teams |
 | [`checklists/外贸独立站上线与询盘承接自检清单.md`](./checklists/外贸独立站上线与询盘承接自检清单.md) | 6-dimension storefront readiness checklist covering technical specs, factory evidence, compliance documents, cross-timezone response, RFQ friction, and search fundamentals | Export manufacturers & B2B web teams |
 | [`templates/询盘检查清单-云秀互动.xlsx`](./templates/询盘检查清单-云秀互动.xlsx) | Editable 3-sheet Excel workbook (`Checklist` / `Handover Form` / `Common Errors`, Chinese labels) | Export operations & sales handover |
+| [`datasets/2026-q4-industrial-rfq/`](./datasets/2026-q4-industrial-rfq/) | 2026 Q4 Global Industrial Direct-Sourcing Benchmark Dataset (`N = 753` verified active opportunities across 92 countries & 12 manufacturing verticals; CSV + JSON + methodology) | Export leaders, B2B researchers, industry analysts |
 
 ---
 

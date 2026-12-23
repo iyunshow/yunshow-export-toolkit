@@ -1,0 +1,476 @@
+{
+  "report_id": "yunshow-overseas-rfq-benchmark-2026-q4",
+  "snapshot_date": "2026-12-23",
+  "publisher": "云秀互动科技（武汉）有限公司（YunShow Interactive）",
+  "source_platform": "云秀出海（https://overseas.iyunshow.com/）",
+  "methodology": "基于 2026 年第四季度在采核验商机样本库（截至 2026-12-23，status='open'，样本量 N=753，不含私域预留池与已截标归档项）进行全量脱敏聚合统计；不含任何买方实名、联系方式或可反查单条细节。",
+  "sample_size": 753,
+  "country_count": 92,
+  "non_us_share_pct": 82.9,
+  "commercial_non_tender_count": 686,
+  "commercial_non_tender_pct": 91.1,
+  "regions": [
+    {
+      "region": "欧洲",
+      "count": 307,
+      "share_pct": 40.8,
+      "commercial_direct": 276,
+      "public_tender": 31,
+      "commercial_pct": 89.9,
+      "top_countries": [
+        {
+          "country": "德国",
+          "count": 38
+        },
+        {
+          "country": "瑞士",
+          "count": 31
+        },
+        {
+          "country": "荷兰",
+          "count": 28
+        },
+        {
+          "country": "英国",
+          "count": 27
+        },
+        {
+          "country": "波兰",
+          "count": 21
+        },
+        {
+          "country": "捷克",
+          "count": 18
+        },
+        {
+          "country": "法国",
+          "count": 17
+        },
+        {
+          "country": "瑞典",
+          "count": 16
+        },
+        {
+          "country": "奥地利",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "region": "北美",
+      "count": 168,
+      "share_pct": 22.3,
+      "commercial_direct": 150,
+      "public_tender": 18,
+      "commercial_pct": 89.3,
+      "top_countries": [
+        {
+          "country": "美国",
+          "count": 129
+        },
+        {
+          "country": "加拿大",
+          "count": 39
+        }
+      ]
+    },
+    {
+      "region": "亚太",
+      "count": 132,
+      "share_pct": 17.5,
+      "commercial_direct": 128,
+      "public_tender": 4,
+      "commercial_pct": 97.0,
+      "top_countries": [
+        {
+          "country": "澳大利亚",
+          "count": 38
+        },
+        {
+          "country": "印度",
+          "count": 17
+        },
+        {
+          "country": "新加坡",
+          "count": 10
+        },
+        {
+          "country": "马来西亚",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "region": "中东",
+      "count": 67,
+      "share_pct": 8.9,
+      "commercial_direct": 62,
+      "public_tender": 5,
+      "commercial_pct": 92.5,
+      "top_countries": [
+        {
+          "country": "阿联酋",
+          "count": 22
+        },
+        {
+          "country": "沙特阿拉伯",
+          "count": 12
+        },
+        {
+          "country": "阿曼",
+          "count": 8
+        },
+        {
+          "country": "卡塔尔",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "region": "非洲",
+      "count": 46,
+      "share_pct": 6.1,
+      "commercial_direct": 37,
+      "public_tender": 9,
+      "commercial_pct": 80.4,
+      "top_countries": [
+        {
+          "country": "南非",
+          "count": 14
+        },
+        {
+          "country": "坦桑尼亚",
+          "count": 4
+        },
+        {
+          "country": "肯尼亚",
+          "count": 3
+        },
+        {
+          "country": "赞比亚",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "region": "拉美",
+      "count": 33,
+      "share_pct": 4.4,
+      "commercial_direct": 33,
+      "public_tender": 0,
+      "commercial_pct": 100.0,
+      "top_countries": [
+        {
+          "country": "巴西",
+          "count": 10
+        },
+        {
+          "country": "秘鲁",
+          "count": 4
+        },
+        {
+          "country": "智利",
+          "count": 4
+        },
+        {
+          "country": "墨西哥",
+          "count": 4
+        }
+      ]
+    }
+  ],
+  "verticals": [
+    {
+      "l1_code": "L1-10",
+      "vertical_zh": "纺织服装、工装与家纺",
+      "vertical_en": "Apparel, Workwear & Home Textiles",
+      "count": 123,
+      "share_pct": 16.3
+    },
+    {
+      "l1_code": "L1-04",
+      "vertical_zh": "工业机械、产线与精密机加",
+      "vertical_en": "Industrial Machinery, Lines & CNC",
+      "count": 110,
+      "share_pct": 14.6
+    },
+    {
+      "l1_code": "L1-05",
+      "vertical_zh": "新能源、储能与电力电气",
+      "vertical_en": "New Energy, Storage & Power Electrical",
+      "count": 110,
+      "share_pct": 14.6
+    },
+    {
+      "l1_code": "L1-03",
+      "vertical_zh": "五金、紧固件与流体阀门",
+      "vertical_en": "Hardware, Fasteners & Fluid Valves",
+      "count": 75,
+      "share_pct": 10.0
+    },
+    {
+      "l1_code": "L1-12",
+      "vertical_zh": "化工原料、农资与生物/食品链",
+      "vertical_en": "Chemicals, Agri-Inputs & Bio/Food Chain",
+      "count": 70,
+      "share_pct": 9.3
+    },
+    {
+      "l1_code": "L1-06",
+      "vertical_zh": "建筑材料、钢构与工程物资",
+      "vertical_en": "Building Materials, Steel & Engineering",
+      "count": 64,
+      "share_pct": 8.5
+    },
+    {
+      "l1_code": "L1-07",
+      "vertical_zh": "包装、印刷与工业耗材",
+      "vertical_en": "Packaging, Printing & Consumables",
+      "count": 49,
+      "share_pct": 6.5
+    },
+    {
+      "l1_code": "L1-09",
+      "vertical_zh": "电子信息、照明与安防通信",
+      "vertical_en": "Electronics, Lighting & Telecom",
+      "count": 47,
+      "share_pct": 6.2
+    },
+    {
+      "l1_code": "L1-01",
+      "vertical_zh": "车辆、工程机械与轨交装备",
+      "vertical_en": "Vehicles, Construction Machinery & Rail",
+      "count": 41,
+      "share_pct": 5.4
+    },
+    {
+      "l1_code": "L1-08",
+      "vertical_zh": "医疗器械、诊断与实验耗材",
+      "vertical_en": "Medical Devices, IVD & Lab Supplies",
+      "count": 25,
+      "share_pct": 3.3
+    },
+    {
+      "l1_code": "L1-02",
+      "vertical_zh": "汽车零部件与售后件",
+      "vertical_en": "Auto Parts & Aftermarket",
+      "count": 25,
+      "share_pct": 3.3
+    },
+    {
+      "l1_code": "L1-11",
+      "vertical_zh": "家居家具与商显轻工",
+      "vertical_en": "Furniture, Home & Commercial Display",
+      "count": 14,
+      "share_pct": 1.9
+    }
+  ],
+  "procurement_modes": [
+    {
+      "mode": "企业私营直采 RFQ",
+      "count": 454,
+      "share_pct": 60.3
+    },
+    {
+      "mode": "常年复购与 OEM 补库",
+      "count": 166,
+      "share_pct": 22.0
+    },
+    {
+      "mode": "公开招投标与公共采购",
+      "count": 67,
+      "share_pct": 8.9
+    },
+    {
+      "mode": "长协、入库招募与项目衍生",
+      "count": 66,
+      "share_pct": 8.8
+    }
+  ],
+  "certifications": [
+    {
+      "certification": "CE 欧盟合规认证",
+      "mentions": 125,
+      "mention_rate_pct": 16.6
+    },
+    {
+      "certification": "ISO 9001 质量体系",
+      "mentions": 117,
+      "mention_rate_pct": 15.5
+    },
+    {
+      "certification": "UL / CSA 北美安全认证",
+      "mentions": 90,
+      "mention_rate_pct": 12.0
+    },
+    {
+      "certification": "IEC / IEEE / UN38.3 电气储能",
+      "mentions": 82,
+      "mention_rate_pct": 10.9
+    },
+    {
+      "certification": "RoHS / REACH 环保合规",
+      "mentions": 52,
+      "mention_rate_pct": 6.9
+    },
+    {
+      "certification": "ASME / API / PED 承压流体",
+      "mentions": 52,
+      "mention_rate_pct": 6.9
+    },
+    {
+      "certification": "OEKO-TEX / GRS / GOTS / BSCI",
+      "mentions": 35,
+      "mention_rate_pct": 4.6
+    },
+    {
+      "certification": "FDA / IVDR / MDR 医械合规",
+      "mentions": 33,
+      "mention_rate_pct": 4.4
+    },
+    {
+      "certification": "FSC / BRCGS / FSSC 包装食品",
+      "mentions": 32,
+      "mention_rate_pct": 4.2
+    },
+    {
+      "certification": "ISO 13485 医疗质量体系",
+      "mentions": 19,
+      "mention_rate_pct": 2.5
+    },
+    {
+      "certification": "IATF 16949 汽车质量体系",
+      "mentions": 19,
+      "mention_rate_pct": 2.5
+    }
+  ],
+  "top_countries": [
+    {
+      "country": "美国",
+      "count": 129,
+      "share_pct": 17.1
+    },
+    {
+      "country": "加拿大",
+      "count": 39,
+      "share_pct": 5.2
+    },
+    {
+      "country": "澳大利亚",
+      "count": 38,
+      "share_pct": 5.0
+    },
+    {
+      "country": "德国",
+      "count": 38,
+      "share_pct": 5.0
+    },
+    {
+      "country": "瑞士",
+      "count": 31,
+      "share_pct": 4.1
+    },
+    {
+      "country": "荷兰",
+      "count": 28,
+      "share_pct": 3.7
+    },
+    {
+      "country": "英国",
+      "count": 27,
+      "share_pct": 3.6
+    },
+    {
+      "country": "阿联酋",
+      "count": 22,
+      "share_pct": 2.9
+    },
+    {
+      "country": "波兰",
+      "count": 21,
+      "share_pct": 2.8
+    },
+    {
+      "country": "捷克",
+      "count": 18,
+      "share_pct": 2.4
+    },
+    {
+      "country": "法国",
+      "count": 17,
+      "share_pct": 2.3
+    },
+    {
+      "country": "印度",
+      "count": 17,
+      "share_pct": 2.3
+    },
+    {
+      "country": "瑞典",
+      "count": 16,
+      "share_pct": 2.1
+    },
+    {
+      "country": "南非",
+      "count": 14,
+      "share_pct": 1.9
+    },
+    {
+      "country": "奥地利",
+      "count": 13,
+      "share_pct": 1.7
+    },
+    {
+      "country": "沙特阿拉伯",
+      "count": 12,
+      "share_pct": 1.6
+    },
+    {
+      "country": "意大利",
+      "count": 12,
+      "share_pct": 1.6
+    },
+    {
+      "country": "新加坡",
+      "count": 10,
+      "share_pct": 1.3
+    },
+    {
+      "country": "巴西",
+      "count": 10,
+      "share_pct": 1.3
+    },
+    {
+      "country": "马来西亚",
+      "count": 9,
+      "share_pct": 1.2
+    }
+  ],
+  "scale_tiers": [
+    {
+      "tier": "大型采购",
+      "count": 314,
+      "share_pct": 41.7
+    },
+    {
+      "tier": "中型标的",
+      "count": 266,
+      "share_pct": 35.3
+    },
+    {
+      "tier": "小型试单",
+      "count": 64,
+      "share_pct": 8.5
+    },
+    {
+      "tier": "千万欧元级",
+      "count": 63,
+      "share_pct": 8.4
+    },
+    {
+      "tier": "百万欧元级",
+      "count": 46,
+      "share_pct": 6.1
+    }
+  ]
+}
