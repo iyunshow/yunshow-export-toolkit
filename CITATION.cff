@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this benchmark dataset or toolkit in research, media coverage, or industry reports, please cite it using the metadata below."
+type: dataset
+title: "2026 Q4 Global Industrial Direct-Sourcing Benchmark (N=753) & Export Toolkit"
+authors:
+  - name: "YunShow Interactive"
+    website: "https://global.iyunshow.com/"
+    email: "support@iyunshow.com"
+    city: "Wuhan"
+    country: "CN"
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/iyunshow/yunshow-export-toolkit"
+url: "https://global.iyunshow.com/insights/2026-q4-china-industrial-sourcing-benchmarks/"
+keywords:
+  - industrial-sourcing
+  - b2b-export
+  - manufacturing-rfq
+  - open-dataset
+  - global-trade
+  - benchmark

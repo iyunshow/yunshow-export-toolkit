@@ -3,7 +3,7 @@
   "snapshot_date": "2026-12-23",
   "publisher": "云秀互动科技（武汉）有限公司（YunShow Interactive）",
   "source_platform": "云秀出海（https://overseas.iyunshow.com/）",
-  "methodology": "基于 2026 年第四季度在采核验商机样本库（截至 2026-12-23，status='open'，样本量 N=753，不含私域预留池与已截标归档项）进行全量脱敏聚合统计；不含任何买方实名、联系方式或可反查单条细节。",
+  "methodology": "基于 2026 年第四季度已核验在采工业直采需求样本库（快照截至 2026-12-23，样本量 N=753，不含已截标归档项）进行全量脱敏聚合统计；不含任何买方实名、联系方式或可反查单条细节。",
   "sample_size": 753,
   "country_count": 92,
   "non_us_share_pct": 82.9,
@@ -181,86 +181,86 @@
   ],
   "verticals": [
     {
-      "l1_code": "L1-10",
-      "vertical_zh": "纺织服装、工装与家纺",
-      "vertical_en": "Apparel, Workwear & Home Textiles",
+      "sector_slug": "apparel-textiles",
+      "sector_zh": "纺织服装、工装与家纺",
+      "sector_en": "Apparel, Workwear & Home Textiles",
       "count": 123,
       "share_pct": 16.3
     },
     {
-      "l1_code": "L1-04",
-      "vertical_zh": "工业机械、产线与精密机加",
-      "vertical_en": "Industrial Machinery, Lines & CNC",
+      "sector_slug": "industrial-machinery-cnc",
+      "sector_zh": "工业机械、产线与精密机加",
+      "sector_en": "Industrial Machinery, Lines & CNC",
       "count": 110,
       "share_pct": 14.6
     },
     {
-      "l1_code": "L1-05",
-      "vertical_zh": "新能源、储能与电力电气",
-      "vertical_en": "New Energy, Storage & Power Electrical",
+      "sector_slug": "new-energy-power",
+      "sector_zh": "新能源、储能与电力电气",
+      "sector_en": "New Energy, Storage & Power Electrical",
       "count": 110,
       "share_pct": 14.6
     },
     {
-      "l1_code": "L1-03",
-      "vertical_zh": "五金、紧固件与流体阀门",
-      "vertical_en": "Hardware, Fasteners & Fluid Valves",
+      "sector_slug": "hardware-valves",
+      "sector_zh": "五金、紧固件与流体阀门",
+      "sector_en": "Hardware, Fasteners & Fluid Valves",
       "count": 75,
       "share_pct": 10.0
     },
     {
-      "l1_code": "L1-12",
-      "vertical_zh": "化工原料、农资与生物/食品链",
-      "vertical_en": "Chemicals, Agri-Inputs & Bio/Food Chain",
+      "sector_slug": "chemicals-bio-food",
+      "sector_zh": "化工原料、农资与生物/食品链",
+      "sector_en": "Chemicals, Agri-Inputs & Bio/Food Chain",
       "count": 70,
       "share_pct": 9.3
     },
     {
-      "l1_code": "L1-06",
-      "vertical_zh": "建筑材料、钢构与工程物资",
-      "vertical_en": "Building Materials, Steel & Engineering",
+      "sector_slug": "building-materials-steel",
+      "sector_zh": "建筑材料、钢构与工程物资",
+      "sector_en": "Building Materials, Steel & Engineering",
       "count": 64,
       "share_pct": 8.5
     },
     {
-      "l1_code": "L1-07",
-      "vertical_zh": "包装、印刷与工业耗材",
-      "vertical_en": "Packaging, Printing & Consumables",
+      "sector_slug": "packaging-printing",
+      "sector_zh": "包装、印刷与工业耗材",
+      "sector_en": "Packaging, Printing & Consumables",
       "count": 49,
       "share_pct": 6.5
     },
     {
-      "l1_code": "L1-09",
-      "vertical_zh": "电子信息、照明与安防通信",
-      "vertical_en": "Electronics, Lighting & Telecom",
+      "sector_slug": "electronics-lighting",
+      "sector_zh": "电子信息、照明与安防通信",
+      "sector_en": "Electronics, Lighting & Telecom",
       "count": 47,
       "share_pct": 6.2
     },
     {
-      "l1_code": "L1-01",
-      "vertical_zh": "车辆、工程机械与轨交装备",
-      "vertical_en": "Vehicles, Construction Machinery & Rail",
+      "sector_slug": "vehicles-rail-machinery",
+      "sector_zh": "车辆、工程机械与轨交装备",
+      "sector_en": "Vehicles, Construction Machinery & Rail",
       "count": 41,
       "share_pct": 5.4
     },
     {
-      "l1_code": "L1-08",
-      "vertical_zh": "医疗器械、诊断与实验耗材",
-      "vertical_en": "Medical Devices, IVD & Lab Supplies",
+      "sector_slug": "medical-ivd-lab",
+      "sector_zh": "医疗器械、诊断与实验耗材",
+      "sector_en": "Medical Devices, IVD & Lab Supplies",
       "count": 25,
       "share_pct": 3.3
     },
     {
-      "l1_code": "L1-02",
-      "vertical_zh": "汽车零部件与售后件",
-      "vertical_en": "Auto Parts & Aftermarket",
+      "sector_slug": "auto-parts-aftermarket",
+      "sector_zh": "汽车零部件与售后件",
+      "sector_en": "Auto Parts & Aftermarket",
       "count": 25,
       "share_pct": 3.3
     },
     {
-      "l1_code": "L1-11",
-      "vertical_zh": "家居家具与商显轻工",
-      "vertical_en": "Furniture, Home & Commercial Display",
+      "sector_slug": "furniture-display",
+      "sector_zh": "家居家具与商显轻工",
+      "sector_en": "Furniture, Home & Commercial Display",
       "count": 14,
       "share_pct": 1.9
     }
@@ -446,31 +446,6 @@
       "share_pct": 1.2
     }
   ],
-  "scale_tiers": [
-    {
-      "tier": "大型采购",
-      "count": 314,
-      "share_pct": 41.7
-    },
-    {
-      "tier": "中型标的",
-      "count": 266,
-      "share_pct": 35.3
-    },
-    {
-      "tier": "小型试单",
-      "count": 64,
-      "share_pct": 8.5
-    },
-    {
-      "tier": "千万欧元级",
-      "count": 63,
-      "share_pct": 8.4
-    },
-    {
-      "tier": "百万欧元级",
-      "count": 46,
-      "share_pct": 6.1
-    }
-  ]
+  "english_report_url": "https://global.iyunshow.com/insights/2026-q4-china-industrial-sourcing-benchmarks/",
+  "chinese_report_url": "https://overseas.iyunshow.com/report-2026-q4-industrial-rfq.html"
 }

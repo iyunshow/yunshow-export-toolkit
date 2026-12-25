@@ -5,18 +5,18 @@ region,亚太,亚太,亚太,132,17.5,2026-12-23
 region,中东,中东,中东,67,8.9,2026-12-23
 region,非洲,非洲,非洲,46,6.1,2026-12-23
 region,拉美,拉美,拉美,33,4.4,2026-12-23
-vertical,L1-10,纺织服装、工装与家纺,"Apparel, Workwear & Home Textiles",123,16.3,2026-12-23
-vertical,L1-04,工业机械、产线与精密机加,"Industrial Machinery, Lines & CNC",110,14.6,2026-12-23
-vertical,L1-05,新能源、储能与电力电气,"New Energy, Storage & Power Electrical",110,14.6,2026-12-23
-vertical,L1-03,五金、紧固件与流体阀门,"Hardware, Fasteners & Fluid Valves",75,10.0,2026-12-23
-vertical,L1-12,化工原料、农资与生物/食品链,"Chemicals, Agri-Inputs & Bio/Food Chain",70,9.3,2026-12-23
-vertical,L1-06,建筑材料、钢构与工程物资,"Building Materials, Steel & Engineering",64,8.5,2026-12-23
-vertical,L1-07,包装、印刷与工业耗材,"Packaging, Printing & Consumables",49,6.5,2026-12-23
-vertical,L1-09,电子信息、照明与安防通信,"Electronics, Lighting & Telecom",47,6.2,2026-12-23
-vertical,L1-01,车辆、工程机械与轨交装备,"Vehicles, Construction Machinery & Rail",41,5.4,2026-12-23
-vertical,L1-08,医疗器械、诊断与实验耗材,"Medical Devices, IVD & Lab Supplies",25,3.3,2026-12-23
-vertical,L1-02,汽车零部件与售后件,Auto Parts & Aftermarket,25,3.3,2026-12-23
-vertical,L1-11,家居家具与商显轻工,"Furniture, Home & Commercial Display",14,1.9,2026-12-23
+vertical,apparel-textiles,纺织服装、工装与家纺,"Apparel, Workwear & Home Textiles",123,16.3,2026-12-23
+vertical,industrial-machinery-cnc,工业机械、产线与精密机加,"Industrial Machinery, Lines & CNC",110,14.6,2026-12-23
+vertical,new-energy-power,新能源、储能与电力电气,"New Energy, Storage & Power Electrical",110,14.6,2026-12-23
+vertical,hardware-valves,五金、紧固件与流体阀门,"Hardware, Fasteners & Fluid Valves",75,10.0,2026-12-23
+vertical,chemicals-bio-food,化工原料、农资与生物/食品链,"Chemicals, Agri-Inputs & Bio/Food Chain",70,9.3,2026-12-23
+vertical,building-materials-steel,建筑材料、钢构与工程物资,"Building Materials, Steel & Engineering",64,8.5,2026-12-23
+vertical,packaging-printing,包装、印刷与工业耗材,"Packaging, Printing & Consumables",49,6.5,2026-12-23
+vertical,electronics-lighting,电子信息、照明与安防通信,"Electronics, Lighting & Telecom",47,6.2,2026-12-23
+vertical,vehicles-rail-machinery,车辆、工程机械与轨交装备,"Vehicles, Construction Machinery & Rail",41,5.4,2026-12-23
+vertical,medical-ivd-lab,医疗器械、诊断与实验耗材,"Medical Devices, IVD & Lab Supplies",25,3.3,2026-12-23
+vertical,auto-parts-aftermarket,汽车零部件与售后件,Auto Parts & Aftermarket,25,3.3,2026-12-23
+vertical,furniture-display,家居家具与商显轻工,"Furniture, Home & Commercial Display",14,1.9,2026-12-23
 procurement_mode,企业私营直采 RFQ,企业私营直采 RFQ,企业私营直采 RFQ,454,60.3,2026-12-23
 procurement_mode,常年复购与 OEM 补库,常年复购与 OEM 补库,常年复购与 OEM 补库,166,22.0,2026-12-23
 procurement_mode,公开招投标与公共采购,公开招投标与公共采购,公开招投标与公共采购,67,8.9,2026-12-23
