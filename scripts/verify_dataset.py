@@ -26,7 +26,7 @@ TABLES_DIR = DATASET_DIR / "tables"
 DATAPACKAGE_PATH = DATASET_DIR / "datapackage.json"
 SCHEMA_PATH = DATASET_DIR / "schema" / "benchmark.schema.json"
 
-CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+CJK_RE = re.compile(r"[\u4e00-\u9fff\u3000-\u303f\uff01-\uff0f\uff1a-\uff20]")
 
 
 def read_csv_rows(path: Path) -> list[dict[str, str]]:
@@ -151,27 +151,78 @@ def verify_all(root: Path = ROOT) -> list[str]:
                 if CJK_RE.search(row[lf]):
                     errors.append(f"{filename}/{row['key']}: CJK leak in {lf}: {row[lf]}")
 
-    # 4. Verify flat CSV parity
+    # 4. Verify flat CSV parity (row count, numeric values, and zero CJK leak)
     flat_rows = read_csv_rows(flat_csv_path)
-    expected_flat_total = sum(
-        len(data[s]) for s in ("regions", "verticals", "procurement_modes", "certifications", "top_countries")
-    )
-    if len(flat_rows) != expected_flat_total:
-        errors.append(f"Flat CSV row count {len(flat_rows)} != expected {expected_flat_total}")
+    expected_flat_map: dict[tuple[str, str], tuple[int, float]] = {}
+    for cat, sec, ck, pk in [
+        ("region", "regions", "count", "share_pct"),
+        ("vertical", "verticals", "count", "share_pct"),
+        ("procurement_mode", "procurement_modes", "count", "share_pct"),
+        ("certification", "certifications", "mentions", "mention_rate_pct"),
+        ("top_country", "top_countries", "count", "share_pct"),
+    ]:
+        for item in data[sec]:
+            expected_flat_map[(cat, item["key"])] = (int(item[ck]), float(item[pk]))
+            calc_pct = round(int(item[ck]) / sample_size * 100.0, 1)
+            if abs(float(item[pk]) - calc_pct) > 0.11:
+                errors.append(f"{sec}/{item['key']}: {pk} {item[pk]} != computed {calc_pct}")
+
+    if len(flat_rows) != len(expected_flat_map):
+        errors.append(f"Flat CSV row count {len(flat_rows)} != expected {len(expected_flat_map)}")
     for row in flat_rows:
+        pair = (row.get("category", ""), row.get("key", ""))
+        if pair not in expected_flat_map:
+            errors.append(f"Flat CSV unexpected row: {pair}")
+        else:
+            exp_c, exp_p = expected_flat_map[pair]
+            if int(row["count"]) != exp_c or abs(float(row["share_pct"]) - exp_p) > 0.05:
+                errors.append(f"Flat CSV numeric mismatch for {pair}: ({row['count']}, {row['share_pct']}) != ({exp_c}, {exp_p})")
         for lf in ("label_en", "label_de", "label_es"):
             if not row.get(lf, "").strip():
                 errors.append(f"Flat CSV missing {lf} for {row.get('category')}/{row.get('key')}")
             if CJK_RE.search(row.get(lf, "")):
                 errors.append(f"Flat CSV CJK leak in {lf}: {row.get(lf)}")
 
-    # 5. Verify Frictionless datapackage resources exist & JSON schema loads cleanly
+    # Verify commercial_non_tender_pct and region top_countries subset consistency
+    expected_comm_pct = round(int(data["commercial_non_tender_count"]) / sample_size * 100.0, 1)
+    if abs(float(data["commercial_non_tender_pct"]) - expected_comm_pct) > 0.11:
+        errors.append(f"commercial_non_tender_pct {data['commercial_non_tender_pct']} != {expected_comm_pct}")
+
+    top20_by_iso = {c["iso2"]: int(c["count"]) for c in data["top_countries"]}
+    for region in data["regions"]:
+        sub_sum = sum(int(tc["count"]) for tc in region.get("top_countries", []))
+        if sub_sum > int(region["count"]):
+            errors.append(f"Region {region['key']} top_countries sum ({sub_sum}) > region count ({region['count']})")
+        for tc in region.get("top_countries", []):
+            if tc["iso2"] in top20_by_iso and top20_by_iso[tc["iso2"]] != int(tc["count"]):
+                errors.append(f"Country {tc['iso2']} count mismatch between regions and top_countries")
+
+    # 5. Verify Frictionless datapackage resources exist & validate JSON against benchmark.schema.json
     dp = json.loads(datapackage_path.read_text(encoding="utf-8"))
     for res in dp.get("resources", []):
         res_path = dataset_dir / res["path"]
         if not res_path.is_file():
             errors.append(f"datapackage.json references missing resource: {res['path']}")
-    json.loads(schema_path.read_text(encoding="utf-8"))
+
+    schema = json.loads(schema_path.read_text(encoding="utf-8"))
+    for req_field in schema.get("required", []):
+        if req_field not in data:
+            errors.append(f"JSON missing schema-required field: {req_field}")
+    for prop_name, rules in schema.get("properties", {}).items():
+        if prop_name not in data:
+            continue
+        val = data[prop_name]
+        ptype = rules.get("type")
+        if ptype == "integer" and not (isinstance(val, int) and not isinstance(val, bool)):
+            errors.append(f"Schema type mismatch for {prop_name}: expected integer")
+        elif ptype == "number" and not (isinstance(val, (int, float)) and not isinstance(val, bool)):
+            errors.append(f"Schema type mismatch for {prop_name}: expected number")
+        elif ptype == "array" and (not isinstance(val, list) or len(val) < int(rules.get("minItems", 0))):
+            errors.append(f"Schema array validation failed for {prop_name}")
+        if "minimum" in rules and isinstance(val, (int, float)) and val < rules["minimum"]:
+            errors.append(f"Schema minimum violation for {prop_name}: {val} < {rules['minimum']}")
+        if "maximum" in rules and isinstance(val, (int, float)) and val > rules["maximum"]:
+            errors.append(f"Schema maximum violation for {prop_name}: {val} > {rules['maximum']}")
 
     return errors
 

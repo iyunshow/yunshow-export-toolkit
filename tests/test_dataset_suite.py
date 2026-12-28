@@ -39,6 +39,13 @@ class TestDatasetSuite(unittest.TestCase):
         self.assertEqual(rows[0]["label"], "Europa")
         self.assertEqual(rows[0]["count"], 307)
 
+    def test_invalid_top_raises_value_error(self) -> None:
+        data = load_benchmark()
+        with self.assertRaises(ValueError):
+            query_section(data, "regions", lang="en", top=0)
+        with self.assertRaises(ValueError):
+            query_section(data, "regions", lang="en", top=-3)
+
     def test_workbooks_exist_for_all_four_languages(self) -> None:
         root = Path(__file__).resolve().parent.parent
         for name in (

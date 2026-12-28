@@ -104,14 +104,16 @@ def query_section(
                 continue
         rows.append(row)
 
-    if top is not None and top > 0:
+    if top is not None:
+        if top <= 0:
+            raise ValueError("--top must be a positive integer (>= 1).")
         rows = rows[:top]
     return rows
 
 
 def format_output(rows: list[dict[str, Any]], fmt: str, lang: str = "en") -> str:
     h_lang = "zh" if lang.lower().startswith("zh") else lang.lower()
-    h_key, h_label, h_count, h_pct = HEADERS.get(h_lang, HEADERS["en"])
+    _, h_label, h_count, h_pct = HEADERS.get(h_lang, HEADERS["en"])
 
     if fmt == "json":
         return json.dumps(rows, ensure_ascii=False, indent=2)
@@ -156,7 +158,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--lang",
         default="en",
-        choices=["en", "zh", "de", "es"],
+        choices=["en", "zh", "zh-cn", "de", "es"],
         help="Output language.",
     )
     parser.add_argument(

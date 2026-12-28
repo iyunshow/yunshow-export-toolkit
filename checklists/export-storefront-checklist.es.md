@@ -22,7 +22,7 @@ Antes de invertir en ferias internacionales, campañas pagadas o prospección co
 - [ ] Los requisitos clave del mercado destino — CE, ISO 9001, certificado de material EN 10204 3.1, IATF 16949, UL/CSA, ASME/PED o FDA/MDR — figuran junto a los productos aplicables.
 - [ ] Números de certificado, organismos emisores y alcance vigente coinciden con la entidad fabricante real.
 
-## 4. Atención Multihuso Horario y Clarificación de Requisitos
+## 4. Atención en Múltiples Zonas Horarias y Clarificación de Requisitos
 
 - [ ] Los compradores que navegan desde Europa o América reciben orientación estructurada inmediata en lugar de un buzón inactivo fuera de horario.
 - [ ] La captación inicial confirma material, disponibilidad de planos 2D/3D, volumen estimado, puerto destino y certificaciones antes del traspaso al equipo comercial.
