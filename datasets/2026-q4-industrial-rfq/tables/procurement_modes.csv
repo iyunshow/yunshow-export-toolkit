@@ -1,0 +1,5 @@
+key,label_en,label_zh,label_de,label_es,count,share_pct,snapshot_date
+private-enterprise-rfq,Private Enterprise Direct RFQ,企业私营直采 RFQ,Private Industrie-RFQ (Direktanfrage),RFQ privada directa de empresas,454,60.3,2026-12-23
+recurring-oem-replenishment,Recurring OEM & Replenishment,常年复购与 OEM 补库,Laufender OEM- & Wiederbeschaffungsbedarf,Reposición OEM y compras recurrentes,166,22.0,2026-12-23
+public-tenders-procurement,Public Tenders & Government Procurement,公开招投标与公共采购,Öffentliche Ausschreibungen & Vergaben,Licitaciones públicas y contratación estatal,67,8.9,2026-12-23
+framework-vendor-onboarding,Framework Agreements & Vendor Onboarding,长协、入库招募与项目衍生,Rahmenverträge & Lieferantenqualifizierung,Acuerdos marco y homologación de proveedores,66,8.8,2026-12-23

@@ -1,46 +1,75 @@
-# 云秀互动 · 全球工业直采公开基准与外贸实用检查表
+# YunShow Industrial Sourcing Benchmarks & Export Toolkit (`v2.0.0`)
 
-> 由 **云秀互动科技（武汉）有限公司（YunShow Interactive）** 维护的公开行业基准数据与通用外贸工作底稿，供制造出口企业、外贸团队与行业研究者免费下载复用。  
-> [English Version (README.en.md)](./README.en.md) · 仓库地址：[github.com/iyunshow/yunshow-export-toolkit](https://github.com/iyunshow/yunshow-export-toolkit)
+[![Dataset & CLI CI](https://github.com/iyunshow/yunshow-export-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/iyunshow/yunshow-export-toolkit/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/badge/Release-v2.0.0-0A55D6?style=flat-square)](https://github.com/iyunshow/yunshow-export-toolkit/releases)
+[![Open Data](https://img.shields.io/badge/Standard-Frictionless%20Data-0F766E?style=flat-square)](./datasets/2026-q4-industrial-rfq/datapackage.json)
+[![License: MIT](https://img.shields.io/badge/License-MIT-071525?style=flat-square)](./LICENSE)
+[![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20%E4%B8%AD%E6%96%87%20%7C%20DE%20%7C%20ES-08AEDD?style=flat-square)](https://iyunshow.github.io/)
+
+> **English** · [简体中文](./README.zh-CN.md) · [Deutsch](./README.de.md) · [Español](./README.es.md)
+
+Open, reproducible **2026 Q4 Global Industrial Direct-Sourcing Benchmark** (`N = 753` verified active procurement requests across **92 countries/regions** and **12 manufacturing verticals**) paired with zero-dependency Python 3 verification/query utilities and multilingual B2B export workbooks, maintained by **YunShow Interactive Technology (Wuhan) Co., Ltd.**
 
 ---
 
-## 包含内容
+## Key Executive Findings (`Snapshot: 2026-12-23`)
 
-| 文件 | 用途 | 适用对象 |
+| Metric | Verified Figure | Commercial Significance |
 |---|---|---|
-| [`templates/询盘检查清单-云秀互动.xlsx`](./templates/询盘检查清单-云秀互动.xlsx) | 含「询盘检查清单 / 交接单 / 常见错误」3 张工作表，统一记录客户原话、待补规格与需人工确认项 | 外贸经理、外贸业务员、售前跟进团队 |
-| [`checklists/外贸独立站上线与询盘承接自检清单.md`](./checklists/外贸独立站上线与询盘承接自检清单.md) | 覆盖产品参数、工厂真实性、认证凭证、跨时区响应、表单体验与搜索基础的 6 维商业自查清单 | 出口制造企业负责人、外贸市场团队 |
-| [`checklists/b2b-rfq-handover-fields.md`](./checklists/b2b-rfq-handover-fields.md) | 中英双语 B2B 询盘交接常用要素表，区分「客户已明确项」「待补信息」与「必须人工确认的报价/交期边界」 | 外贸销售与市场团队 |
-| [`datasets/2026-q4-industrial-rfq/`](./datasets/2026-q4-industrial-rfq/) | 2026 Q4 全球工业直采需求脱敏聚合基准数据（快照样本 N = 753，覆盖 92 国/地区与 12 大制造行业；含 CSV / JSON 与双语说明） | 制造出口决策者、外贸研究与行业分析 |
+| **Sample Scope** | **753 requests · 92 countries · 12 verticals** | Broad cross-regional industrial manufacturing demand |
+| **Non-US Market Share** | **82.9%** (`624 / 753`) | Global industrial demand is heavily diversified beyond the US (`17.1%`) |
+| **Leading Region** | **Europe — 40.8%** (`307 / 753`) | Led by Germany (`38`), Switzerland (`31`), Netherlands (`28`), UK (`27`), Poland (`21`) |
+| **Commercial Non-Tender Direct Buying** | **91.1%** (`686 / 753`) | Private RFQs (`60.3%`), recurring OEM replenishment (`22.0%`), framework/onboarding (`8.8%`) vs. public tenders (`8.9%`) |
+| **Top Compliance Gates** | **CE (`16.6%`) · ISO 9001 (`15.5%`) · UL/CSA (`12.0%`)** | Technical standards and compliance documentation decide first-round supplier shortlists |
 
 ---
 
-## 在线免费配套工具（免注册，浏览器本地运行）
+## Quick Start (Zero External Dependencies)
 
-- **制造业询盘交接完整性检测（中/英）**：https://iyunshow.com/tools/rfq-handover/
-- **工厂英文独立站专业度 6 维自测（中文版）**：https://overseas.iyunshow.com/tools-website-audit.html
-- **2026 Q4 全球工业直采需求观察报告（中文版）**：https://overseas.iyunshow.com/report-2026-q4-industrial-rfq.html
-- **2026 Q4 Global Industrial Sourcing Benchmarks（English）**：https://global.iyunshow.com/insights/2026-q4-china-industrial-sourcing-benchmarks/
+Requires **Python 3.9+** (standard library only — zero `pip install` required):
 
----
+```bash
+# 1. Run full mathematical & multilingual integrity verification
+python3 scripts/verify_dataset.py
 
-## 关于云秀互动（YunShow Interactive）
+# 2. Query benchmark slices in English, Chinese, German, or Spanish
+python3 scripts/query_benchmark.py --section regions --lang en --format markdown
+python3 scripts/query_benchmark.py --section certifications --lang de --top 6
+python3 scripts/query_benchmark.py --section verticals --lang es --format json
 
-**云秀互动科技（武汉）有限公司（YunShow Interactive Technology (Wuhan) Co., Ltd.）** 创立于 2015 年，总部位于湖北武汉，是 AI 驱动的商业执行伙伴，核心口号：**「链接人与 Agent，让 Agent 服务商业。」**
-
-- **中文母站（DAE 数智员工 / 小蝶 Dia / FDE 落地协作）**：https://iyunshow.com/
-- **云秀出海（面向中国制造工厂的全球直采商机与出海支持）**：https://overseas.iyunshow.com/
-- **YunShow Interactive Global（English · China Execution & Sourcing Partner）**：https://global.iyunshow.com/
-- **Dia by YunShow Interactive（English · B2B Website AI Sales Agent）**：https://convert.iyunshow.com/
-- **官方联系邮箱**：support@iyunshow.com
+# 3. Run the automated unit test suite
+python3 -m unittest discover -s tests -v
+```
 
 ---
 
-## 使用边界与许可
+## Repository Architecture
 
-- 本仓库仅提供公开行业聚合统计数据与通用外贸工作模板，不含任何企业内部源码、核心业务机制、客户数据或保密信息。
-- 涉及技术适配、报价、认证适用范围及交期承诺的商业判断，须由企业具备权限的人员最终书面确认。
-- 本仓库按 [MIT License](./LICENSE) 开放复用（引用方式见 [`CITATION.cff`](./CITATION.cff)）。
+| Path | Deliverable | Format |
+|---|---|---|
+| [`datasets/2026-q4-industrial-rfq/`](./datasets/2026-q4-industrial-rfq/) | 4-language aggregate benchmark (`benchmark-2026-q4.json`), flat CSV, 5 normalized relational CSV tables (`regions`, `verticals`, `procurement_modes`, `certifications`, `top_countries`), Frictionless `datapackage.json`, and JSON Schema | JSON · CSV · Schema |
+| [`scripts/verify_dataset.py`](./scripts/verify_dataset.py) | Deterministic cross-total, JSON↔CSV parity, schema, and 4-language completeness verifier | Python 3 CLI |
+| [`scripts/query_benchmark.py`](./scripts/query_benchmark.py) | Multi-format (`table`/`markdown`/`json`/`csv`) multilingual dataset query utility for analysts & automated workflows | Python 3 CLI |
+| [`checklists/`](./checklists/) | 6-dimension export storefront readiness checklists (**EN / ZH / DE / ES**) and bilingual RFQ handover specification | Markdown |
+| [`templates/`](./templates/) | Formula-ready B2B RFQ handover workbooks (**EN / ZH / DE / ES**) | `.xlsx` |
+| [`tests/`](./tests/) | Automated unit tests executed on every commit via GitHub Actions CI | `unittest` |
 
-Powered by YunShow Interactive · 需要官网 7×24 自动收集询盘要素并交接？了解小蝶 Dia：https://iyunshow.com/dia/manufacturing/
+---
+
+## Companion Repositories & Free Interactive Tools
+
+- **Open Research & Interactive Portal**: [iyunshow.github.io](https://iyunshow.github.io/) — Filter the 2026 Q4 dataset, compare multi-supplier landed costs, and score storefront readiness locally in your browser.
+- **China Sourcing Playbooks & 2027 EU Compliance**: [`iyunshow/china-sourcing-playbooks`](https://github.com/iyunshow/china-sourcing-playbooks) — Factory verification, EU CBAM & Battery Passport gates, Incoterms® 2020 matrix, and landed-cost CLI.
+- **B2B Storefront & RFQ Conversion Standards**: [`iyunshow/b2b-storefront-rfq-playbook`](https://github.com/iyunshow/b2b-storefront-rfq-playbook) — 100-point storefront rubric, 6-vertical question banks, and offline RFQ checker CLI.
+- **2026 Q4 Full Report (English)**: [global.iyunshow.com/insights/2026-q4-china-industrial-sourcing-benchmarks/](https://global.iyunshow.com/insights/2026-q4-china-industrial-sourcing-benchmarks/)
+- **Free Bilingual RFQ Handover Checker**: [iyunshow.com/tools/rfq-handover/?lang=en](https://iyunshow.com/tools/rfq-handover/?lang=en)
+
+---
+
+## Citation & License
+
+- **License**: Released under the [MIT License](./LICENSE) for unrestricted research, editorial, and commercial reference use.
+- **Machine-Readable Citation**: See [`CITATION.cff`](./CITATION.cff) or use GitHub's *"Cite this repository"* button.
+- **Scope**: Contains anonymized aggregate industry statistics and generic trade utilities exclusively — zero proprietary source code and zero buyer-identifiable data.
+
+Powered by YunShow Interactive · Ready for verified China factory matching? Explore YunShow Global: https://global.iyunshow.com/services/china-sourcing/

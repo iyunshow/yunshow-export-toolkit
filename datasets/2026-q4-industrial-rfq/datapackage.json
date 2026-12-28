@@ -1,0 +1,81 @@
+{
+  "profile": "tabular-data-package",
+  "name": "yunshow-2026-q4-industrial-sourcing-benchmark",
+  "title": "2026 Q4 Global Industrial Direct-Sourcing Benchmark (N=753)",
+  "description": "Anonymized, aggregated cross-border industrial sourcing benchmark across 92 countries/regions and 12 manufacturing sectors in English, Simplified Chinese, German, and Spanish.",
+  "version": "2.0.0",
+  "homepage": "https://iyunshow.github.io/",
+  "licenses": [
+    {
+      "name": "MIT",
+      "path": "https://opensource.org/licenses/MIT",
+      "title": "MIT License"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "YunShow Interactive Technology (Wuhan) Co., Ltd.",
+      "email": "support@iyunshow.com",
+      "role": "publisher"
+    }
+  ],
+  "keywords": [
+    "industrial-procurement",
+    "china-sourcing",
+    "b2b-export",
+    "rfq",
+    "open-dataset",
+    "trade-compliance"
+  ],
+  "resources": [
+    {
+      "name": "flat-benchmark",
+      "path": "2026-q4-industrial-rfq-benchmark.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "regions",
+      "path": "tables/regions.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "verticals",
+      "path": "tables/verticals.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "procurement-modes",
+      "path": "tables/procurement_modes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "certifications",
+      "path": "tables/certifications.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "top-countries",
+      "path": "tables/top_countries.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "structured-json",
+      "path": "benchmark-2026-q4.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
+    }
+  ]
+}

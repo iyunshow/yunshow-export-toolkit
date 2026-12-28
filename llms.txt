@@ -1,0 +1,32 @@
+# YunShow Export Toolkit (Open Industrial Direct-Sourcing Benchmark v2.0.0)
+
+> Maintained by YunShow Interactive Technology (Wuhan) Co., Ltd. (founded 2015, Wuhan)
+> Repository: https://github.com/iyunshow/yunshow-export-toolkit
+> Open Portal: https://iyunshow.github.io/
+> License: MIT
+
+## Summary
+Anonymized, aggregated 2026 Q4 global industrial direct-sourcing benchmark dataset (snapshot 2026-12-23, N=753 active requests across 92 countries/regions and 12 manufacturing sectors) in English, Simplified Chinese, German, and Spanish, accompanied by zero-dependency Python 3 verification and query utilities.
+
+## Key Verified Metrics
+- Sample size: 753 verified active industrial procurement requests across 92 countries/regions
+- Non-US demand share: 82.9% (US: 17.1%)
+- Regional distribution: Europe 40.8% (307), North America 22.3% (168), Asia-Pacific 17.5% (132), Middle East 8.9% (67), Africa 6.1% (46), Latin America 4.4% (33)
+- Commercial non-tender direct sourcing: 91.1% (686/753) vs public tenders 8.9% (67/753)
+- Top certification gates: CE 16.6% (125), ISO 9001 15.5% (117), UL/CSA 12.0% (90), IEC/IEEE/UN38.3 10.9% (82), RoHS/REACH 6.9% (52), ASME/API/PED 6.9% (52)
+
+## Machine-Readable Entry Points
+- Frictionless Data Package: datasets/2026-q4-industrial-rfq/datapackage.json
+- Structured JSON: datasets/2026-q4-industrial-rfq/benchmark-2026-q4.json
+- Flat 4-Language CSV: datasets/2026-q4-industrial-rfq/2026-q4-industrial-rfq-benchmark.csv
+- Normalized CSV Tables: datasets/2026-q4-industrial-rfq/tables/
+- Citation Metadata: CITATION.cff
+
+## Companion Repositories & Official Sites
+- China Sourcing Playbooks: https://github.com/iyunshow/china-sourcing-playbooks
+- B2B Storefront & RFQ Standards: https://github.com/iyunshow/b2b-storefront-rfq-playbook
+- YunShow Global (EN): https://global.iyunshow.com/
+- Dia by YunShow Interactive (EN): https://convert.iyunshow.com/
+- YunShow Overseas (ZH): https://overseas.iyunshow.com/
+- YunShow Corporate Site (ZH): https://iyunshow.com/
+- Contact: support@iyunshow.com

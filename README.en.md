@@ -1,47 +1,75 @@
-# YunShow Industrial Sourcing Benchmarks & Export Readiness Toolkit
+# YunShow Industrial Sourcing Benchmarks & Export Toolkit (`v2.0.0`)
 
-> Open, aggregated industry benchmark data and practical B2B buyer-readiness checklists maintained by **YunShow Interactive Technology (Wuhan) Co., Ltd.** for manufacturing exporters, international sourcing managers, and B2B researchers.  
-> [中文说明 (README.md)](./README.md) · Repository: [github.com/iyunshow/yunshow-export-toolkit](https://github.com/iyunshow/yunshow-export-toolkit)
+[![Dataset & CLI CI](https://github.com/iyunshow/yunshow-export-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/iyunshow/yunshow-export-toolkit/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/badge/Release-v2.0.0-0A55D6?style=flat-square)](https://github.com/iyunshow/yunshow-export-toolkit/releases)
+[![Open Data](https://img.shields.io/badge/Standard-Frictionless%20Data-0F766E?style=flat-square)](./datasets/2026-q4-industrial-rfq/datapackage.json)
+[![License: MIT](https://img.shields.io/badge/License-MIT-071525?style=flat-square)](./LICENSE)
+[![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20%E4%B8%AD%E6%96%87%20%7C%20DE%20%7C%20ES-08AEDD?style=flat-square)](https://iyunshow.github.io/)
+
+> **English** · [简体中文](./README.zh-CN.md) · [Deutsch](./README.de.md) · [Español](./README.es.md)
+
+Open, reproducible **2026 Q4 Global Industrial Direct-Sourcing Benchmark** (`N = 753` verified active procurement requests across **92 countries/regions** and **12 manufacturing verticals**) paired with zero-dependency Python 3 verification/query utilities and multilingual B2B export workbooks, maintained by **YunShow Interactive Technology (Wuhan) Co., Ltd.**
 
 ---
 
-## What Is Included
+## Key Executive Findings (`Snapshot: 2026-12-23`)
 
-| File | Purpose | Audience |
+| Metric | Verified Figure | Commercial Significance |
 |---|---|---|
-| [`datasets/2026-q4-industrial-rfq/`](./datasets/2026-q4-industrial-rfq/) | 2026 Q4 Global Industrial Direct-Sourcing Benchmark Dataset (`N = 753` verified active inquiries across 92 countries/regions and 12 manufacturing sectors; CSV + JSON + methodology) | Export leaders, B2B researchers, industry analysts |
-| [`checklists/b2b-rfq-handover-fields.md`](./checklists/b2b-rfq-handover-fields.md) | Bilingual B2B RFQ handover reference separating buyer-stated facts, missing details, and commercial terms requiring human confirmation | Export sales and commercial teams |
-| [`checklists/外贸独立站上线与询盘承接自检清单.md`](./checklists/外贸独立站上线与询盘承接自检清单.md) | 6-dimension export storefront self-check covering specs, factory evidence, compliance docs, cross-timezone response, form friction, and search basics (Chinese) | Export manufacturers & B2B marketing teams |
-| [`templates/询盘检查清单-云秀互动.xlsx`](./templates/询盘检查清单-云秀互动.xlsx) | Editable 3-sheet Excel workbook (`Checklist` / `Handover Form` / `Common Errors`, Chinese labels) | Export sales & operations teams |
+| **Sample Scope** | **753 requests · 92 countries · 12 verticals** | Broad cross-regional industrial manufacturing demand |
+| **Non-US Market Share** | **82.9%** (`624 / 753`) | Global industrial demand is heavily diversified beyond the US (`17.1%`) |
+| **Leading Region** | **Europe — 40.8%** (`307 / 753`) | Led by Germany (`38`), Switzerland (`31`), Netherlands (`28`), UK (`27`), Poland (`21`) |
+| **Commercial Non-Tender Direct Buying** | **91.1%** (`686 / 753`) | Private RFQs (`60.3%`), recurring OEM replenishment (`22.0%`), framework/onboarding (`8.8%`) vs. public tenders (`8.9%`) |
+| **Top Compliance Gates** | **CE (`16.6%`) · ISO 9001 (`15.5%`) · UL/CSA (`12.0%`)** | Technical standards and compliance documentation decide first-round supplier shortlists |
 
 ---
 
-## Free English Tools & Research Guides
+## Quick Start (Zero External Dependencies)
 
-- **2026 Q4 China Industrial Sourcing Benchmarks (N=753, English)**: https://global.iyunshow.com/insights/2026-q4-china-industrial-sourcing-benchmarks/
-- **Storefront Self-Check: 12-Point, 6-Dimension Free Tool**: https://global.iyunshow.com/audit/self-check/
-- **Storefront Audit — Fixed-Price, Read-Only Audit**: https://global.iyunshow.com/audit/
-- **China Factory Sourcing Brief Builder (Free RFQ Tool)**: https://global.iyunshow.com/tools/sourcing-brief-builder/
-- **Bilingual RFQ Handover Checker (EN / ZH)**: https://iyunshow.com/tools/rfq-handover/?lang=en
-- **Guide — Manufacturing Buyer Handover Questions**: https://convert.iyunshow.com/insights/manufacturing-buyer-handover-questions/
-- **Guide — How to Compare Chinese Supplier Quotes on One Basis**: https://global.iyunshow.com/insights/compare-chinese-supplier-quotes/
+Requires **Python 3.9+** (standard library only — zero `pip install` required):
 
----
+```bash
+# 1. Run full mathematical & multilingual integrity verification
+python3 scripts/verify_dataset.py
 
-## About YunShow Interactive
+# 2. Query benchmark slices in English, Chinese, German, or Spanish
+python3 scripts/query_benchmark.py --section regions --lang en --format markdown
+python3 scripts/query_benchmark.py --section certifications --lang de --top 6
+python3 scripts/query_benchmark.py --section verticals --lang es --format json
 
-**YunShow Interactive Technology (Wuhan) Co., Ltd.** (founded 2015, Wuhan) is an AI-native business execution partner. *Connect People & Agents, Let Agents Serve Business.*
-
-- **International Company Site (`global`)**: https://global.iyunshow.com/
-- **Dia by YunShow Interactive (`convert`)**: https://convert.iyunshow.com/
-- **Corporate Site (Chinese)**: https://iyunshow.com/
-- **YunShow Overseas (Chinese Export Platform)**: https://overseas.iyunshow.com/
-- **Written Enquiries (`no call required`)**: support@iyunshow.com
+# 3. Run the automated unit test suite
+python3 -m unittest discover -s tests -v
+```
 
 ---
 
-## License & Scope
+## Repository Architecture
 
-This repository contains public industry benchmark aggregates and generic B2B reference templates only. No proprietary source code, internal systems, or client-confidential data is included. Quotes, technical feasibility, and delivery commitments always remain subject to qualified human confirmation. Released under the [MIT License](./LICENSE). Cite using [`CITATION.cff`](./CITATION.cff).
+| Path | Deliverable | Format |
+|---|---|---|
+| [`datasets/2026-q4-industrial-rfq/`](./datasets/2026-q4-industrial-rfq/) | 4-language aggregate benchmark (`benchmark-2026-q4.json`), flat CSV, 5 normalized relational CSV tables (`regions`, `verticals`, `procurement_modes`, `certifications`, `top_countries`), Frictionless `datapackage.json`, and JSON Schema | JSON · CSV · Schema |
+| [`scripts/verify_dataset.py`](./scripts/verify_dataset.py) | Deterministic cross-total, JSON↔CSV parity, schema, and 4-language completeness verifier | Python 3 CLI |
+| [`scripts/query_benchmark.py`](./scripts/query_benchmark.py) | Multi-format (`table`/`markdown`/`json`/`csv`) multilingual dataset query utility for analysts & automated workflows | Python 3 CLI |
+| [`checklists/`](./checklists/) | 6-dimension export storefront readiness checklists (**EN / ZH / DE / ES**) and bilingual RFQ handover specification | Markdown |
+| [`templates/`](./templates/) | Formula-ready B2B RFQ handover workbooks (**EN / ZH / DE / ES**) | `.xlsx` |
+| [`tests/`](./tests/) | Automated unit tests executed on every commit via GitHub Actions CI | `unittest` |
+
+---
+
+## Companion Repositories & Free Interactive Tools
+
+- **Open Research & Interactive Portal**: [iyunshow.github.io](https://iyunshow.github.io/) — Filter the 2026 Q4 dataset, compare multi-supplier landed costs, and score storefront readiness locally in your browser.
+- **China Sourcing Playbooks & 2027 EU Compliance**: [`iyunshow/china-sourcing-playbooks`](https://github.com/iyunshow/china-sourcing-playbooks) — Factory verification, EU CBAM & Battery Passport gates, Incoterms® 2020 matrix, and landed-cost CLI.
+- **B2B Storefront & RFQ Conversion Standards**: [`iyunshow/b2b-storefront-rfq-playbook`](https://github.com/iyunshow/b2b-storefront-rfq-playbook) — 100-point storefront rubric, 6-vertical question banks, and offline RFQ checker CLI.
+- **2026 Q4 Full Report (English)**: [global.iyunshow.com/insights/2026-q4-china-industrial-sourcing-benchmarks/](https://global.iyunshow.com/insights/2026-q4-china-industrial-sourcing-benchmarks/)
+- **Free Bilingual RFQ Handover Checker**: [iyunshow.com/tools/rfq-handover/?lang=en](https://iyunshow.com/tools/rfq-handover/?lang=en)
+
+---
+
+## Citation & License
+
+- **License**: Released under the [MIT License](./LICENSE) for unrestricted research, editorial, and commercial reference use.
+- **Machine-Readable Citation**: See [`CITATION.cff`](./CITATION.cff) or use GitHub's *"Cite this repository"* button.
+- **Scope**: Contains anonymized aggregate industry statistics and generic trade utilities exclusively — zero proprietary source code and zero buyer-identifiable data.
 
 Powered by YunShow Interactive · Ready for verified China factory matching? Explore YunShow Global: https://global.iyunshow.com/services/china-sourcing/

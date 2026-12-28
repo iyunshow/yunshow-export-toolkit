@@ -1,54 +1,54 @@
-dimension,code,label_zh,label_en,count,share_pct,snapshot_date
-region,欧洲,欧洲,欧洲,307,40.8,2026-12-23
-region,北美,北美,北美,168,22.3,2026-12-23
-region,亚太,亚太,亚太,132,17.5,2026-12-23
-region,中东,中东,中东,67,8.9,2026-12-23
-region,非洲,非洲,非洲,46,6.1,2026-12-23
-region,拉美,拉美,拉美,33,4.4,2026-12-23
-vertical,apparel-textiles,纺织服装、工装与家纺,"Apparel, Workwear & Home Textiles",123,16.3,2026-12-23
-vertical,industrial-machinery-cnc,工业机械、产线与精密机加,"Industrial Machinery, Lines & CNC",110,14.6,2026-12-23
-vertical,new-energy-power,新能源、储能与电力电气,"New Energy, Storage & Power Electrical",110,14.6,2026-12-23
-vertical,hardware-valves,五金、紧固件与流体阀门,"Hardware, Fasteners & Fluid Valves",75,10.0,2026-12-23
-vertical,chemicals-bio-food,化工原料、农资与生物/食品链,"Chemicals, Agri-Inputs & Bio/Food Chain",70,9.3,2026-12-23
-vertical,building-materials-steel,建筑材料、钢构与工程物资,"Building Materials, Steel & Engineering",64,8.5,2026-12-23
-vertical,packaging-printing,包装、印刷与工业耗材,"Packaging, Printing & Consumables",49,6.5,2026-12-23
-vertical,electronics-lighting,电子信息、照明与安防通信,"Electronics, Lighting & Telecom",47,6.2,2026-12-23
-vertical,vehicles-rail-machinery,车辆、工程机械与轨交装备,"Vehicles, Construction Machinery & Rail",41,5.4,2026-12-23
-vertical,medical-ivd-lab,医疗器械、诊断与实验耗材,"Medical Devices, IVD & Lab Supplies",25,3.3,2026-12-23
-vertical,auto-parts-aftermarket,汽车零部件与售后件,Auto Parts & Aftermarket,25,3.3,2026-12-23
-vertical,furniture-display,家居家具与商显轻工,"Furniture, Home & Commercial Display",14,1.9,2026-12-23
-procurement_mode,企业私营直采 RFQ,企业私营直采 RFQ,企业私营直采 RFQ,454,60.3,2026-12-23
-procurement_mode,常年复购与 OEM 补库,常年复购与 OEM 补库,常年复购与 OEM 补库,166,22.0,2026-12-23
-procurement_mode,公开招投标与公共采购,公开招投标与公共采购,公开招投标与公共采购,67,8.9,2026-12-23
-procurement_mode,长协、入库招募与项目衍生,长协、入库招募与项目衍生,长协、入库招募与项目衍生,66,8.8,2026-12-23
-certification,CE 欧盟合规认证,CE 欧盟合规认证,CE 欧盟合规认证,125,16.6,2026-12-23
-certification,ISO 9001 质量体系,ISO 9001 质量体系,ISO 9001 质量体系,117,15.5,2026-12-23
-certification,UL / CSA 北美安全认证,UL / CSA 北美安全认证,UL / CSA 北美安全认证,90,12.0,2026-12-23
-certification,IEC / IEEE / UN38.3 电气储能,IEC / IEEE / UN38.3 电气储能,IEC / IEEE / UN38.3 电气储能,82,10.9,2026-12-23
-certification,RoHS / REACH 环保合规,RoHS / REACH 环保合规,RoHS / REACH 环保合规,52,6.9,2026-12-23
-certification,ASME / API / PED 承压流体,ASME / API / PED 承压流体,ASME / API / PED 承压流体,52,6.9,2026-12-23
-certification,OEKO-TEX / GRS / GOTS / BSCI,OEKO-TEX / GRS / GOTS / BSCI,OEKO-TEX / GRS / GOTS / BSCI,35,4.6,2026-12-23
-certification,FDA / IVDR / MDR 医械合规,FDA / IVDR / MDR 医械合规,FDA / IVDR / MDR 医械合规,33,4.4,2026-12-23
-certification,FSC / BRCGS / FSSC 包装食品,FSC / BRCGS / FSSC 包装食品,FSC / BRCGS / FSSC 包装食品,32,4.2,2026-12-23
-certification,ISO 13485 医疗质量体系,ISO 13485 医疗质量体系,ISO 13485 医疗质量体系,19,2.5,2026-12-23
-certification,IATF 16949 汽车质量体系,IATF 16949 汽车质量体系,IATF 16949 汽车质量体系,19,2.5,2026-12-23
-top_country,美国,美国,美国,129,17.1,2026-12-23
-top_country,加拿大,加拿大,加拿大,39,5.2,2026-12-23
-top_country,澳大利亚,澳大利亚,澳大利亚,38,5.0,2026-12-23
-top_country,德国,德国,德国,38,5.0,2026-12-23
-top_country,瑞士,瑞士,瑞士,31,4.1,2026-12-23
-top_country,荷兰,荷兰,荷兰,28,3.7,2026-12-23
-top_country,英国,英国,英国,27,3.6,2026-12-23
-top_country,阿联酋,阿联酋,阿联酋,22,2.9,2026-12-23
-top_country,波兰,波兰,波兰,21,2.8,2026-12-23
-top_country,捷克,捷克,捷克,18,2.4,2026-12-23
-top_country,法国,法国,法国,17,2.3,2026-12-23
-top_country,印度,印度,印度,17,2.3,2026-12-23
-top_country,瑞典,瑞典,瑞典,16,2.1,2026-12-23
-top_country,南非,南非,南非,14,1.9,2026-12-23
-top_country,奥地利,奥地利,奥地利,13,1.7,2026-12-23
-top_country,沙特阿拉伯,沙特阿拉伯,沙特阿拉伯,12,1.6,2026-12-23
-top_country,意大利,意大利,意大利,12,1.6,2026-12-23
-top_country,新加坡,新加坡,新加坡,10,1.3,2026-12-23
-top_country,巴西,巴西,巴西,10,1.3,2026-12-23
-top_country,马来西亚,马来西亚,马来西亚,9,1.2,2026-12-23
+category,key,label_en,label_zh,label_de,label_es,count,share_pct,snapshot_date
+region,europe,Europe,欧洲,Europa,Europa,307,40.8,2026-12-23
+region,north-america,North America,北美,Nordamerika,Norteamérica,168,22.3,2026-12-23
+region,asia-pacific,Asia-Pacific,亚太,Asien-Pazifik,Asia-Pacífico,132,17.5,2026-12-23
+region,middle-east,Middle East,中东,Naher Osten,Oriente Medio,67,8.9,2026-12-23
+region,africa,Africa,非洲,Afrika,África,46,6.1,2026-12-23
+region,latin-america,Latin America,拉美,Lateinamerika,América Latina,33,4.4,2026-12-23
+vertical,apparel-textiles,"Apparel, Workwear & Home Textiles",纺织服装、工装与家纺,"Berufsbekleidung, Textilien & Heimtextilien","Textil técnico, ropa de trabajo y textiles para el hogar",123,16.3,2026-12-23
+vertical,industrial-machinery-cnc,"Industrial Machinery, Lines & CNC",工业机械、产线与精密机加,"Industriemaschinen, Anlagen & CNC-Fertigung","Maquinaria industrial, líneas de producción y CNC",110,14.6,2026-12-23
+vertical,new-energy-power,"New Energy, Storage & Power Electrical",新能源、储能与电力电气,"Erneuerbare Energien, Speicher (BESS) & Elektrotechnik","Energías renovables, almacenamiento BESS y equipo eléctrico",110,14.6,2026-12-23
+vertical,hardware-valves,"Hardware, Fasteners & Fluid Valves",五金、紧固件与流体阀门,"Verbindungselemente, Beschläge & Industriearmaturen","Ferretería industrial, fijaciones y válvulas de fluidos",75,10.0,2026-12-23
+vertical,chemicals-bio-food,"Chemicals, Agri-Inputs & Bio/Food Chain",化工原料、农资与生物/食品链,"Chemie, Agrarrohstoffe & Bio-/Lebensmittelkette","Químicos, insumos agrícolas y cadena bio/alimentaria",70,9.3,2026-12-23
+vertical,building-materials-steel,"Building Materials, Steel & Engineering",建筑材料、钢构与工程物资,"Baustoffe, Stahlbau & Projektmaterialien","Materiales de construcción, acero e ingeniería",64,8.5,2026-12-23
+vertical,packaging-printing,"Packaging, Printing & Consumables",包装、印刷与工业耗材,"Verpackung, Druck & Industrieverbrauchsgüter","Embalaje industrial, impresión y consumibles",49,6.5,2026-12-23
+vertical,electronics-lighting,"Electronics, Lighting & Telecom",电子信息、照明与安防通信,"Elektronik, Beleuchtung & Sicherheitstechnik","Electrónica, iluminación y telecomunicaciones",47,6.2,2026-12-23
+vertical,vehicles-rail-machinery,"Vehicles, Construction Machinery & Rail",车辆、工程机械与轨交装备,"Nutzfahrzeuge, Baumaschinen & Bahntechnik","Vehículos, maquinaria de obra y sector ferroviario",41,5.4,2026-12-23
+vertical,medical-ivd-lab,"Medical Devices, IVD & Lab Supplies",医疗器械、诊断与实验耗材,"Medizintechnik, IVD & Laborbedarf","Dispositivos médicos, diagnóstico IVD y consumibles de laboratorio",25,3.3,2026-12-23
+vertical,auto-parts-aftermarket,Auto Parts & Aftermarket,汽车零部件与售后件,Automobilzulieferteile & Aftermarket,Autopartes y mercado de posventa automotriz,25,3.3,2026-12-23
+vertical,furniture-display,"Furniture, Home & Commercial Display",家居家具与商显轻工,"Möbel, Objekteinrichtung & Ladenbau","Mobiliario, equipamiento comercial y exhibidores",14,1.9,2026-12-23
+procurement_mode,private-enterprise-rfq,Private Enterprise Direct RFQ,企业私营直采 RFQ,Private Industrie-RFQ (Direktanfrage),RFQ privada directa de empresas,454,60.3,2026-12-23
+procurement_mode,recurring-oem-replenishment,Recurring OEM & Replenishment,常年复购与 OEM 补库,Laufender OEM- & Wiederbeschaffungsbedarf,Reposición OEM y compras recurrentes,166,22.0,2026-12-23
+procurement_mode,public-tenders-procurement,Public Tenders & Government Procurement,公开招投标与公共采购,Öffentliche Ausschreibungen & Vergaben,Licitaciones públicas y contratación estatal,67,8.9,2026-12-23
+procurement_mode,framework-vendor-onboarding,Framework Agreements & Vendor Onboarding,长协、入库招募与项目衍生,Rahmenverträge & Lieferantenqualifizierung,Acuerdos marco y homologación de proveedores,66,8.8,2026-12-23
+certification,ce-eu-compliance,CE (EU Conformity),CE 欧盟合规认证,CE-Konformität (EU),Conformidad CE (UE),125,16.6,2026-12-23
+certification,iso-9001,ISO 9001 Quality Management,ISO 9001 质量体系,ISO 9001 Qualitätsmanagement,ISO 9001 Gestión de Calidad,117,15.5,2026-12-23
+certification,ul-csa,UL / CSA (North America Safety),UL / CSA 北美安全认证,UL / CSA (Nordamerika-Sicherheit),UL / CSA (Seguridad Norteamérica),90,12.0,2026-12-23
+certification,iec-ieee-un383,IEC / IEEE / UN38.3 (Electrical & BESS),IEC / IEEE / UN38.3 电气储能,IEC / IEEE / UN38.3 (Elektrik & Speicher),IEC / IEEE / UN38.3 (Eléctrico y BESS),82,10.9,2026-12-23
+certification,rohs-reach,RoHS / REACH (Environmental Compliance),RoHS / REACH 环保合规,RoHS / REACH (Umweltkonformität),RoHS / REACH (Cumplimiento Ambiental),52,6.9,2026-12-23
+certification,asme-api-ped,ASME / API / PED (Pressure & Fluid),ASME / API / PED 承压流体,ASME / API / PED (Druckgeräte & Armaturen),ASME / API / PED (Equipos a Presión),52,6.9,2026-12-23
+certification,oeko-tex-grs-gots-bsci,OEKO-TEX / GRS / GOTS / BSCI (Textiles),OEKO-TEX / GRS / GOTS / BSCI,OEKO-TEX / GRS / GOTS / BSCI (Textil),OEKO-TEX / GRS / GOTS / BSCI (Textil),35,4.6,2026-12-23
+certification,fda-ivdr-mdr,FDA / IVDR / MDR (Medical Devices),FDA / IVDR / MDR 医械合规,FDA / IVDR / MDR (Medizinprodukte),FDA / IVDR / MDR (Dispositivos Médicos),33,4.4,2026-12-23
+certification,fsc-brcgs-fssc,FSC / BRCGS / FSSC (Packaging & Food),FSC / BRCGS / FSSC 包装食品,FSC / BRCGS / FSSC (Verpackung & Lebensmittel),FSC / BRCGS / FSSC (Embalaje y Alimentos),32,4.2,2026-12-23
+certification,iso-13485,ISO 13485 (Medical Quality System),ISO 13485 医疗质量体系,ISO 13485 (Medizintechnik-QM),ISO 13485 (Calidad Médica),19,2.5,2026-12-23
+certification,iatf-16949,IATF 16949 (Automotive Quality System),IATF 16949 汽车质量体系,IATF 16949 (Automobil-QM),IATF 16949 (Calidad Automotriz),19,2.5,2026-12-23
+top_country,us,United States,美国,Vereinigte Staaten (USA),Estados Unidos,129,17.1,2026-12-23
+top_country,ca,Canada,加拿大,Kanada,Canadá,39,5.2,2026-12-23
+top_country,au,Australia,澳大利亚,Australien,Australia,38,5.0,2026-12-23
+top_country,de,Germany,德国,Deutschland,Alemania,38,5.0,2026-12-23
+top_country,ch,Switzerland,瑞士,Schweiz,Suiza,31,4.1,2026-12-23
+top_country,nl,Netherlands,荷兰,Niederlande,Países Bajos,28,3.7,2026-12-23
+top_country,gb,United Kingdom,英国,Vereinigtes Königreich,Reino Unido,27,3.6,2026-12-23
+top_country,ae,United Arab Emirates,阿联酋,Vereinigte Arabische Emirate,Emiratos Árabes Unidos,22,2.9,2026-12-23
+top_country,pl,Poland,波兰,Polen,Polonia,21,2.8,2026-12-23
+top_country,cz,Czechia,捷克,Tschechien,Chequia,18,2.4,2026-12-23
+top_country,fr,France,法国,Frankreich,Francia,17,2.3,2026-12-23
+top_country,in,India,印度,Indien,India,17,2.3,2026-12-23
+top_country,se,Sweden,瑞典,Schweden,Suecia,16,2.1,2026-12-23
+top_country,za,South Africa,南非,Südafrika,Sudáfrica,14,1.9,2026-12-23
+top_country,at,Austria,奥地利,Österreich,Austria,13,1.7,2026-12-23
+top_country,sa,Saudi Arabia,沙特阿拉伯,Saudi-Arabien,Arabia Saudita,12,1.6,2026-12-23
+top_country,it,Italy,意大利,Italien,Italia,12,1.6,2026-12-23
+top_country,sg,Singapore,新加坡,Singapur,Singapur,10,1.3,2026-12-23
+top_country,br,Brazil,巴西,Brasilien,Brasil,10,1.3,2026-12-23
+top_country,my,Malaysia,马来西亚,Malaysia,Malasia,9,1.2,2026-12-23

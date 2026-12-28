@@ -1,17 +1,29 @@
 {
+  "schema_version": "2.0.0",
   "report_id": "yunshow-overseas-rfq-benchmark-2026-q4",
   "snapshot_date": "2026-12-23",
-  "publisher": "云秀互动科技（武汉）有限公司（YunShow Interactive）",
-  "source_platform": "云秀出海（https://overseas.iyunshow.com/）",
-  "methodology": "基于 2026 年第四季度已核验在采工业直采需求样本库（快照截至 2026-12-23，样本量 N=753，不含已截标归档项）进行全量脱敏聚合统计；不含任何买方实名、联系方式或可反查单条细节。",
+  "publisher": "YunShow Interactive Technology (Wuhan) Co., Ltd.",
+  "publisher_zh": "云秀互动科技（武汉）有限公司",
+  "license": "MIT",
+  "languages": [
+    "en",
+    "zh-CN",
+    "de",
+    "es"
+  ],
   "sample_size": 753,
   "country_count": 92,
+  "vertical_count": 12,
   "non_us_share_pct": 82.9,
   "commercial_non_tender_count": 686,
   "commercial_non_tender_pct": 91.1,
   "regions": [
     {
-      "region": "欧洲",
+      "key": "europe",
+      "label_en": "Europe",
+      "label_zh": "欧洲",
+      "label_de": "Europa",
+      "label_es": "Europa",
       "count": 307,
       "share_pct": 40.8,
       "commercial_direct": 276,
@@ -19,45 +31,94 @@
       "commercial_pct": 89.9,
       "top_countries": [
         {
-          "country": "德国",
+          "key": "de",
+          "iso2": "DE",
+          "label_en": "Germany",
+          "label_zh": "德国",
+          "label_de": "Deutschland",
+          "label_es": "Alemania",
           "count": 38
         },
         {
-          "country": "瑞士",
+          "key": "ch",
+          "iso2": "CH",
+          "label_en": "Switzerland",
+          "label_zh": "瑞士",
+          "label_de": "Schweiz",
+          "label_es": "Suiza",
           "count": 31
         },
         {
-          "country": "荷兰",
+          "key": "nl",
+          "iso2": "NL",
+          "label_en": "Netherlands",
+          "label_zh": "荷兰",
+          "label_de": "Niederlande",
+          "label_es": "Países Bajos",
           "count": 28
         },
         {
-          "country": "英国",
+          "key": "gb",
+          "iso2": "GB",
+          "label_en": "United Kingdom",
+          "label_zh": "英国",
+          "label_de": "Vereinigtes Königreich",
+          "label_es": "Reino Unido",
           "count": 27
         },
         {
-          "country": "波兰",
+          "key": "pl",
+          "iso2": "PL",
+          "label_en": "Poland",
+          "label_zh": "波兰",
+          "label_de": "Polen",
+          "label_es": "Polonia",
           "count": 21
         },
         {
-          "country": "捷克",
+          "key": "cz",
+          "iso2": "CZ",
+          "label_en": "Czechia",
+          "label_zh": "捷克",
+          "label_de": "Tschechien",
+          "label_es": "Chequia",
           "count": 18
         },
         {
-          "country": "法国",
+          "key": "fr",
+          "iso2": "FR",
+          "label_en": "France",
+          "label_zh": "法国",
+          "label_de": "Frankreich",
+          "label_es": "Francia",
           "count": 17
         },
         {
-          "country": "瑞典",
+          "key": "se",
+          "iso2": "SE",
+          "label_en": "Sweden",
+          "label_zh": "瑞典",
+          "label_de": "Schweden",
+          "label_es": "Suecia",
           "count": 16
         },
         {
-          "country": "奥地利",
+          "key": "at",
+          "iso2": "AT",
+          "label_en": "Austria",
+          "label_zh": "奥地利",
+          "label_de": "Österreich",
+          "label_es": "Austria",
           "count": 13
         }
       ]
     },
     {
-      "region": "北美",
+      "key": "north-america",
+      "label_en": "North America",
+      "label_zh": "北美",
+      "label_de": "Nordamerika",
+      "label_es": "Norteamérica",
       "count": 168,
       "share_pct": 22.3,
       "commercial_direct": 150,
@@ -65,17 +126,31 @@
       "commercial_pct": 89.3,
       "top_countries": [
         {
-          "country": "美国",
+          "key": "us",
+          "iso2": "US",
+          "label_en": "United States",
+          "label_zh": "美国",
+          "label_de": "Vereinigte Staaten (USA)",
+          "label_es": "Estados Unidos",
           "count": 129
         },
         {
-          "country": "加拿大",
+          "key": "ca",
+          "iso2": "CA",
+          "label_en": "Canada",
+          "label_zh": "加拿大",
+          "label_de": "Kanada",
+          "label_es": "Canadá",
           "count": 39
         }
       ]
     },
     {
-      "region": "亚太",
+      "key": "asia-pacific",
+      "label_en": "Asia-Pacific",
+      "label_zh": "亚太",
+      "label_de": "Asien-Pazifik",
+      "label_es": "Asia-Pacífico",
       "count": 132,
       "share_pct": 17.5,
       "commercial_direct": 128,
@@ -83,25 +158,49 @@
       "commercial_pct": 97.0,
       "top_countries": [
         {
-          "country": "澳大利亚",
+          "key": "au",
+          "iso2": "AU",
+          "label_en": "Australia",
+          "label_zh": "澳大利亚",
+          "label_de": "Australien",
+          "label_es": "Australia",
           "count": 38
         },
         {
-          "country": "印度",
+          "key": "in",
+          "iso2": "IN",
+          "label_en": "India",
+          "label_zh": "印度",
+          "label_de": "Indien",
+          "label_es": "India",
           "count": 17
         },
         {
-          "country": "新加坡",
+          "key": "sg",
+          "iso2": "SG",
+          "label_en": "Singapore",
+          "label_zh": "新加坡",
+          "label_de": "Singapur",
+          "label_es": "Singapur",
           "count": 10
         },
         {
-          "country": "马来西亚",
+          "key": "my",
+          "iso2": "MY",
+          "label_en": "Malaysia",
+          "label_zh": "马来西亚",
+          "label_de": "Malaysia",
+          "label_es": "Malasia",
           "count": 9
         }
       ]
     },
     {
-      "region": "中东",
+      "key": "middle-east",
+      "label_en": "Middle East",
+      "label_zh": "中东",
+      "label_de": "Naher Osten",
+      "label_es": "Oriente Medio",
       "count": 67,
       "share_pct": 8.9,
       "commercial_direct": 62,
@@ -109,25 +208,49 @@
       "commercial_pct": 92.5,
       "top_countries": [
         {
-          "country": "阿联酋",
+          "key": "ae",
+          "iso2": "AE",
+          "label_en": "United Arab Emirates",
+          "label_zh": "阿联酋",
+          "label_de": "Vereinigte Arabische Emirate",
+          "label_es": "Emiratos Árabes Unidos",
           "count": 22
         },
         {
-          "country": "沙特阿拉伯",
+          "key": "sa",
+          "iso2": "SA",
+          "label_en": "Saudi Arabia",
+          "label_zh": "沙特阿拉伯",
+          "label_de": "Saudi-Arabien",
+          "label_es": "Arabia Saudita",
           "count": 12
         },
         {
-          "country": "阿曼",
+          "key": "om",
+          "iso2": "OM",
+          "label_en": "Oman",
+          "label_zh": "阿曼",
+          "label_de": "Oman",
+          "label_es": "Omán",
           "count": 8
         },
         {
-          "country": "卡塔尔",
+          "key": "qa",
+          "iso2": "QA",
+          "label_en": "Qatar",
+          "label_zh": "卡塔尔",
+          "label_de": "Katar",
+          "label_es": "Catar",
           "count": 6
         }
       ]
     },
     {
-      "region": "非洲",
+      "key": "africa",
+      "label_en": "Africa",
+      "label_zh": "非洲",
+      "label_de": "Afrika",
+      "label_es": "África",
       "count": 46,
       "share_pct": 6.1,
       "commercial_direct": 37,
@@ -135,25 +258,49 @@
       "commercial_pct": 80.4,
       "top_countries": [
         {
-          "country": "南非",
+          "key": "za",
+          "iso2": "ZA",
+          "label_en": "South Africa",
+          "label_zh": "南非",
+          "label_de": "Südafrika",
+          "label_es": "Sudáfrica",
           "count": 14
         },
         {
-          "country": "坦桑尼亚",
+          "key": "tz",
+          "iso2": "TZ",
+          "label_en": "Tanzania",
+          "label_zh": "坦桑尼亚",
+          "label_de": "Tansania",
+          "label_es": "Tanzania",
           "count": 4
         },
         {
-          "country": "肯尼亚",
+          "key": "ke",
+          "iso2": "KE",
+          "label_en": "Kenya",
+          "label_zh": "肯尼亚",
+          "label_de": "Kenia",
+          "label_es": "Kenia",
           "count": 3
         },
         {
-          "country": "赞比亚",
+          "key": "zm",
+          "iso2": "ZM",
+          "label_en": "Zambia",
+          "label_zh": "赞比亚",
+          "label_de": "Sambia",
+          "label_es": "Zambia",
           "count": 2
         }
       ]
     },
     {
-      "region": "拉美",
+      "key": "latin-america",
+      "label_en": "Latin America",
+      "label_zh": "拉美",
+      "label_de": "Lateinamerika",
+      "label_es": "América Latina",
       "count": 33,
       "share_pct": 4.4,
       "commercial_direct": 33,
@@ -161,19 +308,39 @@
       "commercial_pct": 100.0,
       "top_countries": [
         {
-          "country": "巴西",
+          "key": "br",
+          "iso2": "BR",
+          "label_en": "Brazil",
+          "label_zh": "巴西",
+          "label_de": "Brasilien",
+          "label_es": "Brasil",
           "count": 10
         },
         {
-          "country": "秘鲁",
+          "key": "pe",
+          "iso2": "PE",
+          "label_en": "Peru",
+          "label_zh": "秘鲁",
+          "label_de": "Peru",
+          "label_es": "Perú",
           "count": 4
         },
         {
-          "country": "智利",
+          "key": "cl",
+          "iso2": "CL",
+          "label_en": "Chile",
+          "label_zh": "智利",
+          "label_de": "Chile",
+          "label_es": "Chile",
           "count": 4
         },
         {
-          "country": "墨西哥",
+          "key": "mx",
+          "iso2": "MX",
+          "label_en": "Mexico",
+          "label_zh": "墨西哥",
+          "label_de": "Mexiko",
+          "label_es": "México",
           "count": 4
         }
       ]
@@ -181,271 +348,456 @@
   ],
   "verticals": [
     {
-      "sector_slug": "apparel-textiles",
-      "sector_zh": "纺织服装、工装与家纺",
-      "sector_en": "Apparel, Workwear & Home Textiles",
+      "key": "apparel-textiles",
+      "label_en": "Apparel, Workwear & Home Textiles",
+      "label_zh": "纺织服装、工装与家纺",
+      "label_de": "Berufsbekleidung, Textilien & Heimtextilien",
+      "label_es": "Textil técnico, ropa de trabajo y textiles para el hogar",
       "count": 123,
       "share_pct": 16.3
     },
     {
-      "sector_slug": "industrial-machinery-cnc",
-      "sector_zh": "工业机械、产线与精密机加",
-      "sector_en": "Industrial Machinery, Lines & CNC",
+      "key": "industrial-machinery-cnc",
+      "label_en": "Industrial Machinery, Lines & CNC",
+      "label_zh": "工业机械、产线与精密机加",
+      "label_de": "Industriemaschinen, Anlagen & CNC-Fertigung",
+      "label_es": "Maquinaria industrial, líneas de producción y CNC",
       "count": 110,
       "share_pct": 14.6
     },
     {
-      "sector_slug": "new-energy-power",
-      "sector_zh": "新能源、储能与电力电气",
-      "sector_en": "New Energy, Storage & Power Electrical",
+      "key": "new-energy-power",
+      "label_en": "New Energy, Storage & Power Electrical",
+      "label_zh": "新能源、储能与电力电气",
+      "label_de": "Erneuerbare Energien, Speicher (BESS) & Elektrotechnik",
+      "label_es": "Energías renovables, almacenamiento BESS y equipo eléctrico",
       "count": 110,
       "share_pct": 14.6
     },
     {
-      "sector_slug": "hardware-valves",
-      "sector_zh": "五金、紧固件与流体阀门",
-      "sector_en": "Hardware, Fasteners & Fluid Valves",
+      "key": "hardware-valves",
+      "label_en": "Hardware, Fasteners & Fluid Valves",
+      "label_zh": "五金、紧固件与流体阀门",
+      "label_de": "Verbindungselemente, Beschläge & Industriearmaturen",
+      "label_es": "Ferretería industrial, fijaciones y válvulas de fluidos",
       "count": 75,
       "share_pct": 10.0
     },
     {
-      "sector_slug": "chemicals-bio-food",
-      "sector_zh": "化工原料、农资与生物/食品链",
-      "sector_en": "Chemicals, Agri-Inputs & Bio/Food Chain",
+      "key": "chemicals-bio-food",
+      "label_en": "Chemicals, Agri-Inputs & Bio/Food Chain",
+      "label_zh": "化工原料、农资与生物/食品链",
+      "label_de": "Chemie, Agrarrohstoffe & Bio-/Lebensmittelkette",
+      "label_es": "Químicos, insumos agrícolas y cadena bio/alimentaria",
       "count": 70,
       "share_pct": 9.3
     },
     {
-      "sector_slug": "building-materials-steel",
-      "sector_zh": "建筑材料、钢构与工程物资",
-      "sector_en": "Building Materials, Steel & Engineering",
+      "key": "building-materials-steel",
+      "label_en": "Building Materials, Steel & Engineering",
+      "label_zh": "建筑材料、钢构与工程物资",
+      "label_de": "Baustoffe, Stahlbau & Projektmaterialien",
+      "label_es": "Materiales de construcción, acero e ingeniería",
       "count": 64,
       "share_pct": 8.5
     },
     {
-      "sector_slug": "packaging-printing",
-      "sector_zh": "包装、印刷与工业耗材",
-      "sector_en": "Packaging, Printing & Consumables",
+      "key": "packaging-printing",
+      "label_en": "Packaging, Printing & Consumables",
+      "label_zh": "包装、印刷与工业耗材",
+      "label_de": "Verpackung, Druck & Industrieverbrauchsgüter",
+      "label_es": "Embalaje industrial, impresión y consumibles",
       "count": 49,
       "share_pct": 6.5
     },
     {
-      "sector_slug": "electronics-lighting",
-      "sector_zh": "电子信息、照明与安防通信",
-      "sector_en": "Electronics, Lighting & Telecom",
+      "key": "electronics-lighting",
+      "label_en": "Electronics, Lighting & Telecom",
+      "label_zh": "电子信息、照明与安防通信",
+      "label_de": "Elektronik, Beleuchtung & Sicherheitstechnik",
+      "label_es": "Electrónica, iluminación y telecomunicaciones",
       "count": 47,
       "share_pct": 6.2
     },
     {
-      "sector_slug": "vehicles-rail-machinery",
-      "sector_zh": "车辆、工程机械与轨交装备",
-      "sector_en": "Vehicles, Construction Machinery & Rail",
+      "key": "vehicles-rail-machinery",
+      "label_en": "Vehicles, Construction Machinery & Rail",
+      "label_zh": "车辆、工程机械与轨交装备",
+      "label_de": "Nutzfahrzeuge, Baumaschinen & Bahntechnik",
+      "label_es": "Vehículos, maquinaria de obra y sector ferroviario",
       "count": 41,
       "share_pct": 5.4
     },
     {
-      "sector_slug": "medical-ivd-lab",
-      "sector_zh": "医疗器械、诊断与实验耗材",
-      "sector_en": "Medical Devices, IVD & Lab Supplies",
+      "key": "medical-ivd-lab",
+      "label_en": "Medical Devices, IVD & Lab Supplies",
+      "label_zh": "医疗器械、诊断与实验耗材",
+      "label_de": "Medizintechnik, IVD & Laborbedarf",
+      "label_es": "Dispositivos médicos, diagnóstico IVD y consumibles de laboratorio",
       "count": 25,
       "share_pct": 3.3
     },
     {
-      "sector_slug": "auto-parts-aftermarket",
-      "sector_zh": "汽车零部件与售后件",
-      "sector_en": "Auto Parts & Aftermarket",
+      "key": "auto-parts-aftermarket",
+      "label_en": "Auto Parts & Aftermarket",
+      "label_zh": "汽车零部件与售后件",
+      "label_de": "Automobilzulieferteile & Aftermarket",
+      "label_es": "Autopartes y mercado de posventa automotriz",
       "count": 25,
       "share_pct": 3.3
     },
     {
-      "sector_slug": "furniture-display",
-      "sector_zh": "家居家具与商显轻工",
-      "sector_en": "Furniture, Home & Commercial Display",
+      "key": "furniture-display",
+      "label_en": "Furniture, Home & Commercial Display",
+      "label_zh": "家居家具与商显轻工",
+      "label_de": "Möbel, Objekteinrichtung & Ladenbau",
+      "label_es": "Mobiliario, equipamiento comercial y exhibidores",
       "count": 14,
       "share_pct": 1.9
     }
   ],
   "procurement_modes": [
     {
-      "mode": "企业私营直采 RFQ",
+      "key": "private-enterprise-rfq",
+      "label_en": "Private Enterprise Direct RFQ",
+      "label_zh": "企业私营直采 RFQ",
+      "label_de": "Private Industrie-RFQ (Direktanfrage)",
+      "label_es": "RFQ privada directa de empresas",
       "count": 454,
       "share_pct": 60.3
     },
     {
-      "mode": "常年复购与 OEM 补库",
+      "key": "recurring-oem-replenishment",
+      "label_en": "Recurring OEM & Replenishment",
+      "label_zh": "常年复购与 OEM 补库",
+      "label_de": "Laufender OEM- & Wiederbeschaffungsbedarf",
+      "label_es": "Reposición OEM y compras recurrentes",
       "count": 166,
       "share_pct": 22.0
     },
     {
-      "mode": "公开招投标与公共采购",
+      "key": "public-tenders-procurement",
+      "label_en": "Public Tenders & Government Procurement",
+      "label_zh": "公开招投标与公共采购",
+      "label_de": "Öffentliche Ausschreibungen & Vergaben",
+      "label_es": "Licitaciones públicas y contratación estatal",
       "count": 67,
       "share_pct": 8.9
     },
     {
-      "mode": "长协、入库招募与项目衍生",
+      "key": "framework-vendor-onboarding",
+      "label_en": "Framework Agreements & Vendor Onboarding",
+      "label_zh": "长协、入库招募与项目衍生",
+      "label_de": "Rahmenverträge & Lieferantenqualifizierung",
+      "label_es": "Acuerdos marco y homologación de proveedores",
       "count": 66,
       "share_pct": 8.8
     }
   ],
   "certifications": [
     {
-      "certification": "CE 欧盟合规认证",
+      "key": "ce-eu-compliance",
+      "label_en": "CE (EU Conformity)",
+      "label_zh": "CE 欧盟合规认证",
+      "label_de": "CE-Konformität (EU)",
+      "label_es": "Conformidad CE (UE)",
       "mentions": 125,
       "mention_rate_pct": 16.6
     },
     {
-      "certification": "ISO 9001 质量体系",
+      "key": "iso-9001",
+      "label_en": "ISO 9001 Quality Management",
+      "label_zh": "ISO 9001 质量体系",
+      "label_de": "ISO 9001 Qualitätsmanagement",
+      "label_es": "ISO 9001 Gestión de Calidad",
       "mentions": 117,
       "mention_rate_pct": 15.5
     },
     {
-      "certification": "UL / CSA 北美安全认证",
+      "key": "ul-csa",
+      "label_en": "UL / CSA (North America Safety)",
+      "label_zh": "UL / CSA 北美安全认证",
+      "label_de": "UL / CSA (Nordamerika-Sicherheit)",
+      "label_es": "UL / CSA (Seguridad Norteamérica)",
       "mentions": 90,
       "mention_rate_pct": 12.0
     },
     {
-      "certification": "IEC / IEEE / UN38.3 电气储能",
+      "key": "iec-ieee-un383",
+      "label_en": "IEC / IEEE / UN38.3 (Electrical & BESS)",
+      "label_zh": "IEC / IEEE / UN38.3 电气储能",
+      "label_de": "IEC / IEEE / UN38.3 (Elektrik & Speicher)",
+      "label_es": "IEC / IEEE / UN38.3 (Eléctrico y BESS)",
       "mentions": 82,
       "mention_rate_pct": 10.9
     },
     {
-      "certification": "RoHS / REACH 环保合规",
+      "key": "rohs-reach",
+      "label_en": "RoHS / REACH (Environmental Compliance)",
+      "label_zh": "RoHS / REACH 环保合规",
+      "label_de": "RoHS / REACH (Umweltkonformität)",
+      "label_es": "RoHS / REACH (Cumplimiento Ambiental)",
       "mentions": 52,
       "mention_rate_pct": 6.9
     },
     {
-      "certification": "ASME / API / PED 承压流体",
+      "key": "asme-api-ped",
+      "label_en": "ASME / API / PED (Pressure & Fluid)",
+      "label_zh": "ASME / API / PED 承压流体",
+      "label_de": "ASME / API / PED (Druckgeräte & Armaturen)",
+      "label_es": "ASME / API / PED (Equipos a Presión)",
       "mentions": 52,
       "mention_rate_pct": 6.9
     },
     {
-      "certification": "OEKO-TEX / GRS / GOTS / BSCI",
+      "key": "oeko-tex-grs-gots-bsci",
+      "label_en": "OEKO-TEX / GRS / GOTS / BSCI (Textiles)",
+      "label_zh": "OEKO-TEX / GRS / GOTS / BSCI",
+      "label_de": "OEKO-TEX / GRS / GOTS / BSCI (Textil)",
+      "label_es": "OEKO-TEX / GRS / GOTS / BSCI (Textil)",
       "mentions": 35,
       "mention_rate_pct": 4.6
     },
     {
-      "certification": "FDA / IVDR / MDR 医械合规",
+      "key": "fda-ivdr-mdr",
+      "label_en": "FDA / IVDR / MDR (Medical Devices)",
+      "label_zh": "FDA / IVDR / MDR 医械合规",
+      "label_de": "FDA / IVDR / MDR (Medizinprodukte)",
+      "label_es": "FDA / IVDR / MDR (Dispositivos Médicos)",
       "mentions": 33,
       "mention_rate_pct": 4.4
     },
     {
-      "certification": "FSC / BRCGS / FSSC 包装食品",
+      "key": "fsc-brcgs-fssc",
+      "label_en": "FSC / BRCGS / FSSC (Packaging & Food)",
+      "label_zh": "FSC / BRCGS / FSSC 包装食品",
+      "label_de": "FSC / BRCGS / FSSC (Verpackung & Lebensmittel)",
+      "label_es": "FSC / BRCGS / FSSC (Embalaje y Alimentos)",
       "mentions": 32,
       "mention_rate_pct": 4.2
     },
     {
-      "certification": "ISO 13485 医疗质量体系",
+      "key": "iso-13485",
+      "label_en": "ISO 13485 (Medical Quality System)",
+      "label_zh": "ISO 13485 医疗质量体系",
+      "label_de": "ISO 13485 (Medizintechnik-QM)",
+      "label_es": "ISO 13485 (Calidad Médica)",
       "mentions": 19,
       "mention_rate_pct": 2.5
     },
     {
-      "certification": "IATF 16949 汽车质量体系",
+      "key": "iatf-16949",
+      "label_en": "IATF 16949 (Automotive Quality System)",
+      "label_zh": "IATF 16949 汽车质量体系",
+      "label_de": "IATF 16949 (Automobil-QM)",
+      "label_es": "IATF 16949 (Calidad Automotriz)",
       "mentions": 19,
       "mention_rate_pct": 2.5
     }
   ],
   "top_countries": [
     {
-      "country": "美国",
+      "key": "us",
+      "iso2": "US",
+      "label_en": "United States",
+      "label_zh": "美国",
+      "label_de": "Vereinigte Staaten (USA)",
+      "label_es": "Estados Unidos",
       "count": 129,
       "share_pct": 17.1
     },
     {
-      "country": "加拿大",
+      "key": "ca",
+      "iso2": "CA",
+      "label_en": "Canada",
+      "label_zh": "加拿大",
+      "label_de": "Kanada",
+      "label_es": "Canadá",
       "count": 39,
       "share_pct": 5.2
     },
     {
-      "country": "澳大利亚",
+      "key": "au",
+      "iso2": "AU",
+      "label_en": "Australia",
+      "label_zh": "澳大利亚",
+      "label_de": "Australien",
+      "label_es": "Australia",
       "count": 38,
       "share_pct": 5.0
     },
     {
-      "country": "德国",
+      "key": "de",
+      "iso2": "DE",
+      "label_en": "Germany",
+      "label_zh": "德国",
+      "label_de": "Deutschland",
+      "label_es": "Alemania",
       "count": 38,
       "share_pct": 5.0
     },
     {
-      "country": "瑞士",
+      "key": "ch",
+      "iso2": "CH",
+      "label_en": "Switzerland",
+      "label_zh": "瑞士",
+      "label_de": "Schweiz",
+      "label_es": "Suiza",
       "count": 31,
       "share_pct": 4.1
     },
     {
-      "country": "荷兰",
+      "key": "nl",
+      "iso2": "NL",
+      "label_en": "Netherlands",
+      "label_zh": "荷兰",
+      "label_de": "Niederlande",
+      "label_es": "Países Bajos",
       "count": 28,
       "share_pct": 3.7
     },
     {
-      "country": "英国",
+      "key": "gb",
+      "iso2": "GB",
+      "label_en": "United Kingdom",
+      "label_zh": "英国",
+      "label_de": "Vereinigtes Königreich",
+      "label_es": "Reino Unido",
       "count": 27,
       "share_pct": 3.6
     },
     {
-      "country": "阿联酋",
+      "key": "ae",
+      "iso2": "AE",
+      "label_en": "United Arab Emirates",
+      "label_zh": "阿联酋",
+      "label_de": "Vereinigte Arabische Emirate",
+      "label_es": "Emiratos Árabes Unidos",
       "count": 22,
       "share_pct": 2.9
     },
     {
-      "country": "波兰",
+      "key": "pl",
+      "iso2": "PL",
+      "label_en": "Poland",
+      "label_zh": "波兰",
+      "label_de": "Polen",
+      "label_es": "Polonia",
       "count": 21,
       "share_pct": 2.8
     },
     {
-      "country": "捷克",
+      "key": "cz",
+      "iso2": "CZ",
+      "label_en": "Czechia",
+      "label_zh": "捷克",
+      "label_de": "Tschechien",
+      "label_es": "Chequia",
       "count": 18,
       "share_pct": 2.4
     },
     {
-      "country": "法国",
+      "key": "fr",
+      "iso2": "FR",
+      "label_en": "France",
+      "label_zh": "法国",
+      "label_de": "Frankreich",
+      "label_es": "Francia",
       "count": 17,
       "share_pct": 2.3
     },
     {
-      "country": "印度",
+      "key": "in",
+      "iso2": "IN",
+      "label_en": "India",
+      "label_zh": "印度",
+      "label_de": "Indien",
+      "label_es": "India",
       "count": 17,
       "share_pct": 2.3
     },
     {
-      "country": "瑞典",
+      "key": "se",
+      "iso2": "SE",
+      "label_en": "Sweden",
+      "label_zh": "瑞典",
+      "label_de": "Schweden",
+      "label_es": "Suecia",
       "count": 16,
       "share_pct": 2.1
     },
     {
-      "country": "南非",
+      "key": "za",
+      "iso2": "ZA",
+      "label_en": "South Africa",
+      "label_zh": "南非",
+      "label_de": "Südafrika",
+      "label_es": "Sudáfrica",
       "count": 14,
       "share_pct": 1.9
     },
     {
-      "country": "奥地利",
+      "key": "at",
+      "iso2": "AT",
+      "label_en": "Austria",
+      "label_zh": "奥地利",
+      "label_de": "Österreich",
+      "label_es": "Austria",
       "count": 13,
       "share_pct": 1.7
     },
     {
-      "country": "沙特阿拉伯",
+      "key": "sa",
+      "iso2": "SA",
+      "label_en": "Saudi Arabia",
+      "label_zh": "沙特阿拉伯",
+      "label_de": "Saudi-Arabien",
+      "label_es": "Arabia Saudita",
       "count": 12,
       "share_pct": 1.6
     },
     {
-      "country": "意大利",
+      "key": "it",
+      "iso2": "IT",
+      "label_en": "Italy",
+      "label_zh": "意大利",
+      "label_de": "Italien",
+      "label_es": "Italia",
       "count": 12,
       "share_pct": 1.6
     },
     {
-      "country": "新加坡",
+      "key": "sg",
+      "iso2": "SG",
+      "label_en": "Singapore",
+      "label_zh": "新加坡",
+      "label_de": "Singapur",
+      "label_es": "Singapur",
       "count": 10,
       "share_pct": 1.3
     },
     {
-      "country": "巴西",
+      "key": "br",
+      "iso2": "BR",
+      "label_en": "Brazil",
+      "label_zh": "巴西",
+      "label_de": "Brasilien",
+      "label_es": "Brasil",
       "count": 10,
       "share_pct": 1.3
     },
     {
-      "country": "马来西亚",
+      "key": "my",
+      "iso2": "MY",
+      "label_en": "Malaysia",
+      "label_zh": "马来西亚",
+      "label_de": "Malaysia",
+      "label_es": "Malasia",
       "count": 9,
       "share_pct": 1.2
     }
   ],
   "english_report_url": "https://global.iyunshow.com/insights/2026-q4-china-industrial-sourcing-benchmarks/",
-  "chinese_report_url": "https://overseas.iyunshow.com/report-2026-q4-industrial-rfq.html"
+  "chinese_report_url": "https://overseas.iyunshow.com/report-2026-q4-industrial-rfq.html",
+  "interactive_portal_url": "https://iyunshow.github.io/"
 }

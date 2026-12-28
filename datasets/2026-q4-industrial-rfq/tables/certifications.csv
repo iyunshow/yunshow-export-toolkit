@@ -1,0 +1,12 @@
+key,label_en,label_zh,label_de,label_es,mentions,mention_rate_pct,snapshot_date
+ce-eu-compliance,CE (EU Conformity),CE 欧盟合规认证,CE-Konformität (EU),Conformidad CE (UE),125,16.6,2026-12-23
+iso-9001,ISO 9001 Quality Management,ISO 9001 质量体系,ISO 9001 Qualitätsmanagement,ISO 9001 Gestión de Calidad,117,15.5,2026-12-23
+ul-csa,UL / CSA (North America Safety),UL / CSA 北美安全认证,UL / CSA (Nordamerika-Sicherheit),UL / CSA (Seguridad Norteamérica),90,12.0,2026-12-23
+iec-ieee-un383,IEC / IEEE / UN38.3 (Electrical & BESS),IEC / IEEE / UN38.3 电气储能,IEC / IEEE / UN38.3 (Elektrik & Speicher),IEC / IEEE / UN38.3 (Eléctrico y BESS),82,10.9,2026-12-23
+rohs-reach,RoHS / REACH (Environmental Compliance),RoHS / REACH 环保合规,RoHS / REACH (Umweltkonformität),RoHS / REACH (Cumplimiento Ambiental),52,6.9,2026-12-23
+asme-api-ped,ASME / API / PED (Pressure & Fluid),ASME / API / PED 承压流体,ASME / API / PED (Druckgeräte & Armaturen),ASME / API / PED (Equipos a Presión),52,6.9,2026-12-23
+oeko-tex-grs-gots-bsci,OEKO-TEX / GRS / GOTS / BSCI (Textiles),OEKO-TEX / GRS / GOTS / BSCI,OEKO-TEX / GRS / GOTS / BSCI (Textil),OEKO-TEX / GRS / GOTS / BSCI (Textil),35,4.6,2026-12-23
+fda-ivdr-mdr,FDA / IVDR / MDR (Medical Devices),FDA / IVDR / MDR 医械合规,FDA / IVDR / MDR (Medizinprodukte),FDA / IVDR / MDR (Dispositivos Médicos),33,4.4,2026-12-23
+fsc-brcgs-fssc,FSC / BRCGS / FSSC (Packaging & Food),FSC / BRCGS / FSSC 包装食品,FSC / BRCGS / FSSC (Verpackung & Lebensmittel),FSC / BRCGS / FSSC (Embalaje y Alimentos),32,4.2,2026-12-23
+iso-13485,ISO 13485 (Medical Quality System),ISO 13485 医疗质量体系,ISO 13485 (Medizintechnik-QM),ISO 13485 (Calidad Médica),19,2.5,2026-12-23
+iatf-16949,IATF 16949 (Automotive Quality System),IATF 16949 汽车质量体系,IATF 16949 (Automobil-QM),IATF 16949 (Calidad Automotriz),19,2.5,2026-12-23

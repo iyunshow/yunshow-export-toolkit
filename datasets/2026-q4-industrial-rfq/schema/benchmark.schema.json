@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/iyunshow/yunshow-export-toolkit/datasets/2026-q4-industrial-rfq/schema/benchmark.schema.json",
+  "title": "YunShow Public Aggregate Sourcing Benchmark",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "report_id",
+    "snapshot_date",
+    "publisher",
+    "sample_size",
+    "country_count",
+    "non_us_share_pct",
+    "commercial_non_tender_count",
+    "commercial_non_tender_pct",
+    "regions",
+    "verticals",
+    "procurement_modes",
+    "certifications",
+    "top_countries"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "report_id": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "sample_size": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "country_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "non_us_share_pct": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "commercial_non_tender_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "commercial_non_tender_pct": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "regions": {
+      "type": "array",
+      "minItems": 1
+    },
+    "verticals": {
+      "type": "array",
+      "minItems": 1
+    },
+    "procurement_modes": {
+      "type": "array",
+      "minItems": 1
+    },
+    "certifications": {
+      "type": "array",
+      "minItems": 1
+    },
+    "top_countries": {
+      "type": "array",
+      "minItems": 1
+    }
+  }
+}

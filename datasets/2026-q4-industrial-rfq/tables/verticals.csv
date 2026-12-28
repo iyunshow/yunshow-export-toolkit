@@ -1,0 +1,13 @@
+key,label_en,label_zh,label_de,label_es,count,share_pct,snapshot_date
+apparel-textiles,"Apparel, Workwear & Home Textiles",纺织服装、工装与家纺,"Berufsbekleidung, Textilien & Heimtextilien","Textil técnico, ropa de trabajo y textiles para el hogar",123,16.3,2026-12-23
+industrial-machinery-cnc,"Industrial Machinery, Lines & CNC",工业机械、产线与精密机加,"Industriemaschinen, Anlagen & CNC-Fertigung","Maquinaria industrial, líneas de producción y CNC",110,14.6,2026-12-23
+new-energy-power,"New Energy, Storage & Power Electrical",新能源、储能与电力电气,"Erneuerbare Energien, Speicher (BESS) & Elektrotechnik","Energías renovables, almacenamiento BESS y equipo eléctrico",110,14.6,2026-12-23
+hardware-valves,"Hardware, Fasteners & Fluid Valves",五金、紧固件与流体阀门,"Verbindungselemente, Beschläge & Industriearmaturen","Ferretería industrial, fijaciones y válvulas de fluidos",75,10.0,2026-12-23
+chemicals-bio-food,"Chemicals, Agri-Inputs & Bio/Food Chain",化工原料、农资与生物/食品链,"Chemie, Agrarrohstoffe & Bio-/Lebensmittelkette","Químicos, insumos agrícolas y cadena bio/alimentaria",70,9.3,2026-12-23
+building-materials-steel,"Building Materials, Steel & Engineering",建筑材料、钢构与工程物资,"Baustoffe, Stahlbau & Projektmaterialien","Materiales de construcción, acero e ingeniería",64,8.5,2026-12-23
+packaging-printing,"Packaging, Printing & Consumables",包装、印刷与工业耗材,"Verpackung, Druck & Industrieverbrauchsgüter","Embalaje industrial, impresión y consumibles",49,6.5,2026-12-23
+electronics-lighting,"Electronics, Lighting & Telecom",电子信息、照明与安防通信,"Elektronik, Beleuchtung & Sicherheitstechnik","Electrónica, iluminación y telecomunicaciones",47,6.2,2026-12-23
+vehicles-rail-machinery,"Vehicles, Construction Machinery & Rail",车辆、工程机械与轨交装备,"Nutzfahrzeuge, Baumaschinen & Bahntechnik","Vehículos, maquinaria de obra y sector ferroviario",41,5.4,2026-12-23
+medical-ivd-lab,"Medical Devices, IVD & Lab Supplies",医疗器械、诊断与实验耗材,"Medizintechnik, IVD & Laborbedarf","Dispositivos médicos, diagnóstico IVD y consumibles de laboratorio",25,3.3,2026-12-23
+auto-parts-aftermarket,Auto Parts & Aftermarket,汽车零部件与售后件,Automobilzulieferteile & Aftermarket,Autopartes y mercado de posventa automotriz,25,3.3,2026-12-23
+furniture-display,"Furniture, Home & Commercial Display",家居家具与商显轻工,"Möbel, Objekteinrichtung & Ladenbau","Mobiliario, equipamiento comercial y exhibidores",14,1.9,2026-12-23

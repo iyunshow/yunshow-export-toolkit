@@ -1,0 +1,28 @@
+name: Dataset Integrity & Multilingual CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Verify dataset cross-totals, schema, and 4-language parity
+        run: python3 scripts/verify_dataset.py
+      - name: Run unit test suite
+        run: python3 -m unittest discover -s tests -v
+      - name: Smoke-test multilingual CLI queries
+        run: |
+          python3 scripts/query_benchmark.py --section summary --lang en --format json > /dev/null
+          python3 scripts/query_benchmark.py --section regions --lang zh --format markdown > /dev/null
+          python3 scripts/query_benchmark.py --section certifications --lang de --top 5 > /dev/null
+          python3 scripts/query_benchmark.py --section verticals --lang es --format csv > /dev/null
